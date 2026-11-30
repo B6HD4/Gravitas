@@ -1,8 +1,9 @@
+
 <?php
 
 header('Content-Type: application/json; charset=utf-8');
 
-$directory = __DIR__ . '../pages/';
+$directory = '../pages/';
 
 if (!is_dir($directory)) {
     mkdir($directory, 0755, true);
@@ -10,7 +11,16 @@ if (!is_dir($directory)) {
 
 $data = json_decode(file_get_contents('php://input'), true);
 
-if (!$data || !isset($data['projectData'])) {
+if (!$data || !isset($data['projectData'], $data['filename'])) {
+    http_response_code(400);
+    echo json_encode(['success' => false]);
+    exit;
+}
+
+// Sécuriser le nom du fichier
+$filename = preg_replace('/[^a-zA-Z0-9_-]/', '', $data['filename']);
+
+if (empty($filename)) {
     http_response_code(400);
     echo json_encode(['success' => false]);
     exit;
@@ -42,20 +52,23 @@ $page = '<!DOCTYPE html>
 </body>
 </html>';
 
-// Sauvegarder HTML
+// Enregistrer le HTML
 file_put_contents(
-    $directory . 'ma-page.html',
+    $directory . $filename . '.html',
     $page,
     LOCK_EX
 );
 
-// Sauvegarder JSON
+// Enregistrer le JSON
 file_put_contents(
-    $directory . 'ma-page.json',
+    $directory . $filename . '.json',
     json_encode($data['projectData'], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE),
     LOCK_EX
 );
 
-echo json_encode(['success' => true]);
+echo json_encode([
+    'success' => true,
+    'filename' => $filename
+]);
 
 ?>

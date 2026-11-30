@@ -1,5 +1,4 @@
-<?php 
-?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head> 
@@ -8,14 +7,24 @@
     <title>Ma page</title>
     
     <!-- Fichiers locaux depuis votre dossier node_modules -->
-    <link rel="stylesheet" href="node_modules/grapesjs/dist/css/grapes.min.css" />
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="../node_modules/grapesjs/dist/css/grapes.min.css" />
+    <link rel="stylesheet" href="../src/style.css" />
     
     <style>
         body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
     </style>
 </head>
 <body>
-
+    <div style="position: absolute; top: 10px; left: 10px; z-index: 9999;">
+        <input
+            type="text"
+            id="filename"
+            placeholder="Nom du fichier"
+            value="ma-page"
+            class="form-control"
+        />
+    </div>
     <div id="gjs">
             <!-- Votre contenu par défaut au premier lancement -->
             <div class="grid-container">
@@ -57,7 +66,7 @@
     </div>
 
     <!-- Script local depuis votre dossier node_modules -->
-    <script src="node_modules/grapesjs/dist/grapes.min.js"></script>
+    <script src="../node_modules/grapesjs/dist/grapes.min.js"></script>
 
     <script type="text/javascript">
        const editor = grapesjs.init({
@@ -69,8 +78,8 @@
 
         canvas: {
             styles: [
-                'node_modules/bootstrap/dist/css/bootstrap.css',
-                'style.css'
+                '../node_modules/bootstrap/dist/css/bootstrap.css',
+                '../src/style.css'
             ]
         },
 
@@ -94,9 +103,24 @@
         command: 'save-page'
     });
 
-    // Commande sauvegarder
-   editor.Commands.add('save-page', {
+    editor.Commands.add('save-page', {
         async run(editor) {
+
+            // Récupérer le nom choisi
+            let filename = document.getElementById('filename').value.trim();
+
+            if (!filename) {
+                alert('Veuillez saisir un nom de fichier');
+                return;
+            }
+
+            // Autoriser uniquement lettres, chiffres, tirets et underscores
+            filename = filename.replace(/[^a-zA-Z0-9_-]/g, '');
+
+            if (!filename) {
+                alert('Nom de fichier invalide');
+                return;
+            }
 
             const cssCanvas = `
                 titre, sommaire {
@@ -118,6 +142,7 @@
                     'Content-Type': 'application/json'
                 },
                 body: JSON.stringify({
+                    filename: filename,
                     html: editor.getHtml(),
                     css: editor.getCss(),
                     cssCanvas: cssCanvas,
@@ -128,7 +153,7 @@
             const result = await response.json();
 
             if (result.success) {
-                alert('Page enregistrée avec succès !');
+                alert('Page enregistrée avec succès : ' + filename + '.html');
             } else {
                 alert('Erreur lors de la sauvegarde');
             }
@@ -137,7 +162,11 @@
     async function chargerProjet() {
 
         try {
-            const response = await fetch('load.php?t=' + Date.now());
+            const filename = document.getElementById('filename').value.trim();
+
+            const response = await fetch(
+                'load.php?filename=' + encodeURIComponent(filename) + '&t=' + Date.now()
+            );
 
             if (!response.ok) {
                 console.log('Aucun projet sauvegardé');
