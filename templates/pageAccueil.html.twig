@@ -1,7 +1,7 @@
 {% extends 'base.html.twig' %}
-{% block css%}
-    <link rel="stylesheet" href="../src/stylePageAccueil.css">
-
+{% block css %}
+    <link rel="stylesheet" href="src/stylePageAccueil.css">
+{% endblock css %}
 {% block content %}
     <body>
     <header>
@@ -9,9 +9,8 @@
     </header>
     <nav class="main-navPageAccueil">
         <ul id="responsive-listPageAccueil">
-            <li><a href="pageAccueil.php" class="nav-button">Accueil</a></li>
             <li><a href="pageArticle.php" class="nav-button">Choisir un article</a></li>
-            <li><a href="pageThematique.php" class="nav-button">Choisir une thématique</a></li>
+            <li><a href="{{ src }}/pageThematiques.php" class="nav-button">Choisir une thématique</a></li>
             <li><a href="ticket.php" class="nav-button">Ticket</a></li>
         </ul>
     </nav>
@@ -36,4 +35,4 @@
     </main>
 </body>
 
-{% endblock %}
+{% endblock content %}
