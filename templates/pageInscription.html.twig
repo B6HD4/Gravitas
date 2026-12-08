@@ -1,0 +1,35 @@
+{% extends "base.html.twig" %}
+
+{% block content %}
+
+<body>
+
+    <div class="container mt-5">
+        <h2 class="mb-4">Création du Profil Utilisateur</h2>
+        <form action="enregistrer_profil.php" method="post" enctype="multipart/form-data" novalidate>
+
+            <div class="mb-3">
+                <label for="prenom" class="form-label">Prénom</label>
+                <input type="text" class="form-control" id="prenom" name="prenom" placeholder="Votre prénom">
+               
+            </div>
+
+            <div class="mb-3">
+                <label for="nom" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom">
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="identifiant@domaine.com">
+                
+            </div>
+
+
+            <button type="submit" class="btn btn-primary">Enregistrer le profil</button>
+        </form>
+    </div>
+
+</body>
+
+{% endblock %} 
+
