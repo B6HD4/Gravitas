@@ -10,5 +10,6 @@ $twig = new \Twig\Environment($loader);
 
 $twig->addGlobal('base', BASE_URL);
 $twig->addGlobal('src', BASE_URL . '/src');
+$twig->addGlobal('css', BASE_URL . '/css');
 $twig->addGlobal('logos', BASE_URL . '/logos');
 $twig->addGlobal('images', BASE_URL . '/images');
