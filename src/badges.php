@@ -8,7 +8,7 @@ header('Content-Type: text/html; charset=UTF-8');
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gravitas</title>
     <meta name="description" content="Affichage des badges" charset="UTF-8">
-    <link rel="link" rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="link" rel="stylesheet" href="style.css">
     </head>
 <?php
         $_SESSION['idUser']='1';
@@ -23,7 +23,11 @@ header('Content-Type: text/html; charset=UTF-8');
         $pdoStatement = $pdo->prepare($sql);
         $pdoStatement->execute();
         $badgesPossede = $pdoStatement->fetchAll(PDO::FETCH_ASSOC);
+        echo "<div class='grid-container'>";
+        echo "<div class='row'>";
+        echo "<div class='col'>";
         foreach ($badges as $badge) {
+            
             foreach ($badge as $key => $value) {
                 if ($key=='idBadge') {
                     $idImage="Image".$value;
@@ -33,14 +37,19 @@ header('Content-Type: text/html; charset=UTF-8');
                     else {
                         $possede=0;
                     }
+                    
                 }
                 if ($key=='lienImage') {
                     echo "<img id=$idImage src=image.php?img=$value&possede=$possede>";
+                    
                 }
                 if ($key=='libelle') {
                     echo"<ul>$value</ul>";
                 }
             }
         }
+        
+        echo "</div>";
+        echo "</div>";
 ?>
 </html>
