@@ -1,5 +1,5 @@
 <?php
-$config = parse_ini_file('config.ini', true);
+$config = parse_ini_file('{{ base }}/config/config.ini', true);
         $DB_HOST=$config["database"]["DB_HOST"];
         $DB_NAME=$config["database"]["DB_NAME"];
         $DB_USER=$config["database"]["DB_USER"];

@@ -1,16 +1,12 @@
 {% extends 'base.html.twig' %}
 
-{% block css %}
-<link rel="stylesheet" type="text/css" href="../styleThematique.css">
-{% endblock %}
-
 {% block content %}
 <?php
 session_start(); 
 
         $_SESSION['idUser']='1';
         //Connexion à la base de données en pdo
-        require_once 'connexion.php';
+        require_once '{{ src }}/connexion.php';
 
         $sql = "SELECT * FROM BADGE";
         $pdoStatement = $pdo->prepare($sql);
@@ -37,7 +33,7 @@ session_start();
                     
                 }
                 if ($key=='lienImage') {
-                    echo "<img id=$idImage src=image.php?img=$value&possede=$possede>";
+                    echo "<img id=$idImage src={{ src }}/image.php?img=$value&possede=$possede>";
                     
                 }
                 if ($key=='libelle') {
