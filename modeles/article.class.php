@@ -4,15 +4,13 @@ class Article {
     private string|null $id;
     private string|null $titre;
     private string|null $contenu;
-    private string|null $date_publication;
     private string|null $thematique_id;
 
-    public function __construct(?string $id = null, ?string $titre = null, ?string $contenu = null, ?string $date_publication = null, ?string $thematique_id = null)
+    public function __construct(?string $id = null, ?string $titre = null, ?string $contenu = null, ?string $thematique_id = null)
     {
         $this->id = $id;
         $this->titre = $titre;
         $this->contenu = $contenu;
-        $this->date_publication = $date_publication;
         $this->thematique_id = $thematique_id;
     }
 
@@ -44,16 +42,6 @@ class Article {
     public function set_contenu(?string $contenu): void
     {
         $this->contenu = $contenu;
-    }
-
-    public function get_date_publication(): ?string
-    {
-        return $this->date_publication;
-    }
-
-    public function set_date_publication(?string $date_publication): void
-    {
-        $this->date_publication = $date_publication;
     }
 
     public function get_thematique_id(): ?string
