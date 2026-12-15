@@ -24,6 +24,20 @@ class Jeu
         private string|null $lien = null;
 
         /**
+         * @param string|null $id
+         * @param string|null $nom
+         * @param string|null $description
+         * @param string|null $lien
+         */
+        public function __construct(?string $id, ?string $nom, ?string $description, ?string $lien)
+        {
+                $this->id = $id;
+                $this->nom = $nom;
+                $this->description = $description;
+                $this->lien = $lien;
+        }
+
+        /**
          * @return string|null
          */
         public function getId(): ?string

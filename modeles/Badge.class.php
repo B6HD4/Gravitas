@@ -18,6 +18,18 @@ class Badge {
         private string|null $lienImage = null;
 
         /**
+         * @param string|null $id
+         * @param string|null $libelle
+         * @param string|null $lienImage
+         */
+        public function __construct(?string $id, ?string $libelle, ?string $lienImage)
+        {
+                $this->id = $id;
+                $this->libelle = $libelle;
+                $this->lienImage = $lienImage;
+        }
+
+        /**
          * @return string|null
          */
         public function getId(): ?string
