@@ -1,5 +1,5 @@
 <?php
 
-require_once __DIR__ . '/src/twig.php';
+require_once __DIR__ . '/config/twig.php';
 
 echo $twig->render('pageAccueil.html.twig', []);
