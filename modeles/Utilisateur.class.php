@@ -26,6 +26,22 @@ class Utilisateur {
         private string|null $droits = null;
 
         /**
+         * @param string|null $id
+         * @param string|null $pseudo
+         * @param string|null $email
+         * @param string|null $password
+         * @param string|null $droits
+         */
+        public function __construct(?string $id, ?string $pseudo, ?string $email, ?string $password, ?string $droits)
+        {
+                $this->id = $id;
+                $this->pseudo = $pseudo;
+                $this->email = $email;
+                $this->password = $password;
+                $this->droits = $droits;
+        }
+
+        /**
          * @return string|null
          */
         public function getId(): ?string
