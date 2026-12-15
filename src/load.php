@@ -1,8 +1,14 @@
+
 <?php
 
 header('Content-Type: application/json; charset=utf-8');
 
-$file = __DIR__ . '../pages/ma-page.json';
+$filename = $_GET['filename'] ?? 'ma-page';
+
+// Sécuriser le nom
+$filename = preg_replace('/[^a-zA-Z0-9_-]/', '', $filename);
+
+$file = '../../pages/' . $filename . '.json';
 
 if (!file_exists($file)) {
     http_response_code(404);
@@ -11,3 +17,5 @@ if (!file_exists($file)) {
 }
 
 readfile($file);
+
+?>
