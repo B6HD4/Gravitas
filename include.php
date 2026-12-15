@@ -7,3 +7,5 @@ require_once 'modeles/bd.class.php';
 //Ajout des contrôleurs
 
 //Ajout des modèles
+require_once 'modeles/Badge.class.php';
+require_once 'modeles/Badge.dao.php';
