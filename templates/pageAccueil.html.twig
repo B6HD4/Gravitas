@@ -16,9 +16,20 @@
     </nav>
     <main id="PageAccueil">
         <section id="articleDuJour" class="colonne1PageAccueil">
-            <article>
-                Globalement link l'article ici mais en responsive ce sera compliqué
-            </article>
+            <h2>Article du jour</h2>
+            {% if articleDuJour is not null %}
+                <article>
+                    <h3>{{ articleDuJour.get_titre() }}</h3>
+                    {# On retire le HTML (l'éditeur GrapesJS en génère) et on coupe l'extrait #}
+                    <p>{{ articleDuJour.get_contenu()|striptags|slice(0, 200) }}…</p>
+                    <a class="btn btn-primary"
+                       href="index.php?controleur=article&methode=afficher&id={{ articleDuJour.get_id() }}">
+                        Lire l'article
+                    </a>
+                </article>
+            {% else %}
+                <p>Aucun article disponible pour le moment.</p>
+            {% endif %}
         </section>
 
         <section id="descriptionAppli" class="colonne2PageAccueil">
