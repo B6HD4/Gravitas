@@ -10,14 +10,12 @@
 
             <div class="mb-3">
                 <label for="prenom" class="form-label">Prénom</label>
-                <input type="text" class="form-control" id="prenom" name="prenom" placeholder="Votre prénom" required minlength="2" maxlength="30"> 
-                
-               
+                <input type="text" class="form-control" id="prenom" name="prenom" placeholder="Votre prénom" required minlength="2" maxlength="40"> 
             </div>
 
             <div class="mb-3">
                 <label for="nom" class="form-label">Nom</label>
-                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" required minlength="2" maxlength="30">
+                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" required minlength="2" maxlength="50">
             </div>
 
             <div class="mb-3">
@@ -29,12 +27,78 @@
             <div class="mb-3">
                 <label for="password" class="form-label">Mot de passe</label>
                 <input type="password" class="form-control" id="password" name="password" required>
-                
+                <div id="password-help" class="form-text">
+                    Lettres, chiffres et caractères spéciaux <code>!?+-@#/*"'()[]{}$%&amp;</code> uniquement.
+                    Pas de caractère répété 3 fois (111, AAA…) ni de suite (123, abc, AZERTY, QWERTY…).
+                </div>
+                <div id="password-feedback" class="invalid-feedback"></div>
             </div>
 
             <button type="submit" class="btn btn-primary">Enregistrer le profil</button>
         </form>
     </div>
+
+    <script>
+    (function () {
+        var form = document.querySelector('form');
+        var input = document.getElementById('password');
+        var feedback = document.getElementById('password-feedback');
+ 
+        // Seuls ces caractères sont autorisés
+        var allowedChars = /^[A-Za-z0-9!?+\-@#\/*"'()\[\]{}$%&]+$/;
+ 
+        // 3 caractères identiques d'affilée : 111, AAA, aaa, $$$ ...
+        var repeatedChars = /(.)\1\1/i;
+ 
+        // Suites de 3 caractères ou plus, dans les deux sens : 123, 321, abc, cba,
+        // azerty, qwerty, qsd, wxc, 890, xyz ...
+        var rows = [
+            'abcdefghijklmnopqrstuvwxyz',
+            '0123456789',
+            '1234567890',
+            'azertyuiop',
+            'qsdfghjklm',
+            'wxcvbn',
+            'qwertyuiop',
+            'asdfghjkl',
+            'zxcvbnm'
+        ];
+        var triples = [];
+        rows.forEach(function (row) {
+            [row, row.split('').reverse().join('')].forEach(function (seq) {
+                for (var i = 0; i <= seq.length - 3; i++) {
+                    triples.push(seq.substr(i, 3));
+                }
+            });
+        });
+        var sequences = new RegExp(triples.join('|'), 'i');
+ 
+        function getError(value) {
+            if (value === '') return 'Le mot de passe est obligatoire.';
+            if (!allowedChars.test(value)) return 'Caractère non autorisé dans le mot de passe.';
+            if (repeatedChars.test(value)) return 'Le mot de passe ne doit pas contenir 3 caractères identiques à la suite.';
+            if (sequences.test(value)) return 'Le mot de passe ne doit pas contenir de suite (123, abc, azerty, qwerty…).';
+            return '';
+        }
+ 
+        function validate() {
+            var error = getError(input.value);
+            input.setCustomValidity(error);
+            feedback.textContent = error;
+            input.classList.toggle('is-invalid', error !== '');
+            input.classList.toggle('is-valid', error === '');
+            return error === '';
+        }
+ 
+        input.addEventListener('input', validate);
+        form.addEventListener('submit', function (event) {
+            if (!validate()) {
+                event.preventDefault();
+                input.focus();
+            }
+        });
+    })();
+    </script>
 
 </body>
 
