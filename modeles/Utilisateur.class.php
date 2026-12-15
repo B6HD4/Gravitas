@@ -7,34 +7,34 @@ class Utilisateur {
         /**
          * @var string|null
          */
-        private string|null $id = null;
+        private string|null $idUser;
         /**
          * @var string|null
          */
-        private string|null $pseudo = null;
+        private string|null $pseudo;
         /**
          * @var string|null
          */
-        private string|null $email = null;
+        private string|null $email;
         /**
          * @var string|null
          */
-        private string|null $password = null;
+        private string|null $password;
         /**
          * @var string|null
          */
-        private string|null $droits = null;
+        private string|null $droits;
 
         /**
-         * @param string|null $id
+         * @param string|null $idUser
          * @param string|null $pseudo
          * @param string|null $email
          * @param string|null $password
          * @param string|null $droits
          */
-        public function __construct(?string $id, ?string $pseudo, ?string $email, ?string $password, ?string $droits)
+        public function __construct(?string $idUser, ?string $pseudo, ?string $email, ?string $password, ?string $droits)
         {
-                $this->id = $id;
+                $this->idUser = $idUser;
                 $this->pseudo = $pseudo;
                 $this->email = $email;
                 $this->password = $password;
@@ -44,17 +44,17 @@ class Utilisateur {
         /**
          * @return string|null
          */
-        public function getId(): ?string
+        public function getIdUser(): ?string
         {
-                return $this->id;
+                return $this->idUser;
         }
 
         /**
-         * @param string|null $id
+         * @param string|null $idUser
          */
-        public function setId(?string $id): void
+        public function setIdUser(?string $idUser): void
         {
-                $this->id = $id;
+                $this->idUser = $idUser;
         }
 
         /**
