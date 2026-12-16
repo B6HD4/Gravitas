@@ -1,106 +1,115 @@
 {% extends "base.html.twig" %}
 
+{% block title %}Inscription{% endblock %}
+{% block css %}
+    <link rel="stylesheet" type="text/css" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+{% endblock %}
+
 {% block content %}
-<link rel="stylesheet" type="text/css" href="../node_modules/bootstrap/dist/css/bootstrap.css">
 <body>
-
-    <div class="container mt-5">
-        <h2 class="mb-4">Création du Profil Utilisateur</h2>
-        <form action="enregistrer_profil.php" method="post" enctype="multipart/form-data" novalidate>
-
+<main class="mt-5">
+    <h2 class="mb-4">Création du Profil Utilisateur</h2>
+ 
+    {% if succes %}
+        <div class="alert alert-success" role="alert">Profil enregistré avec succès.</div>
+    {% else %}
+        <form id="form-inscription" action="controleur.php?controleur=utilisateur&amp;methode=inscrire" method="post" novalidate>
+ 
             <div class="mb-3">
-                <label for="prenom" class="form-label">Prénom</label>
-                <input type="text" class="form-control" id="prenom" name="prenom" placeholder="Votre prénom" required minlength="2" maxlength="40"> 
+                <label for="pseudo" class="form-label">Pseudo</label>
+                <input type="text" class="form-control{% if errors.pseudo is defined %} is-invalid{% endif %}" id="pseudo" name="pseudo"
+                       placeholder="Votre pseudo" required minlength="2" maxlength="50" value="{{ old.pseudo|default('') }}">
+                {% if errors.pseudo is defined %}<div class="invalid-feedback">{{ errors.pseudo }}</div>{% endif %}
             </div>
-
-            <div class="mb-3">
-                <label for="nom" class="form-label">Nom</label>
-                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" required minlength="2" maxlength="50">
-            </div>
-
+ 
             <div class="mb-3">
                 <label for="email" class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" name="email" placeholder="identifiant@domaine.com" required>
-                
+                <input type="email" class="form-control{% if errors.email is defined %} is-invalid{% endif %}" id="email" name="email"
+                       placeholder="identifiant@domaine.com" required value="{{ old.email|default('') }}">
+                {% if errors.email is defined %}<div class="invalid-feedback">{{ errors.email }}</div>{% endif %}
             </div>
-
+ 
             <div class="mb-3">
                 <label for="password" class="form-label">Mot de passe</label>
-                <input type="password" class="form-control" id="password" name="password" required>
+                <input type="password" class="form-control{% if errors.password is defined %} is-invalid{% endif %}" id="password" name="password"
+                       required aria-describedby="password-help password-feedback">
                 <div id="password-help" class="form-text">
                     Lettres, chiffres et caractères spéciaux <code>!?+-@#/*"'()[]{}$%&amp;</code> uniquement.
                     Pas de caractère répété 3 fois (111, AAA…) ni de suite (123, abc, AZERTY, QWERTY…).
                 </div>
-                <div id="password-feedback" class="invalid-feedback"></div>
+                <div id="password-feedback" class="invalid-feedback">{{ errors.password|default('') }}</div>
             </div>
-
+ 
             <button type="submit" class="btn btn-primary">Enregistrer le profil</button>
         </form>
-    </div>
+    {% endif %}
+</main>
+</body>
+{% endblock %}
 
-    <script>
-    (function () {
-        var form = document.querySelector('form');
-        var input = document.getElementById('password');
-        var feedback = document.getElementById('password-feedback');
+{% block script %}
+{% verbatim %}
+<script>
+(function () {
+    var form = document.getElementById('form-inscription');
+    var input = document.getElementById('password');
+    var feedback = document.getElementById('password-feedback');
+    if (!form || !input) return;
  
-        // Seuls ces caractères sont autorisés
-        var allowedChars = /^[A-Za-z0-9!?+\-@#\/*"'()\[\]{}$%&]+$/;
+    // Seuls ces caractères sont autorisés
+    var allowedChars = /^[A-Za-z0-9!?+\-@#\/*"'()\[\]{}$%&]+$/;
  
-        // 3 caractères identiques d'affilée : 111, AAA, aaa, $$$ ...
-        var repeatedChars = /(.)\1\1/i;
+    // 3 caractères identiques d'affilée : 111, AAA, aaa, $$$ ...
+    var repeatedChars = /(.)\1\1/i;
  
-        // Suites de 3 caractères ou plus, dans les deux sens : 123, 321, abc, cba,
-        // azerty, qwerty, qsd, wxc, 890, xyz ...
-        var rows = [
-            'abcdefghijklmnopqrstuvwxyz',
-            '0123456789',
-            '1234567890',
-            'azertyuiop',
-            'qsdfghjklm',
-            'wxcvbn',
-            'qwertyuiop',
-            'asdfghjkl',
-            'zxcvbnm'
-        ];
-        var triples = [];
-        rows.forEach(function (row) {
-            [row, row.split('').reverse().join('')].forEach(function (seq) {
-                for (var i = 0; i <= seq.length - 3; i++) {
-                    triples.push(seq.substr(i, 3));
-                }
-            });
-        });
-        var sequences = new RegExp(triples.join('|'), 'i');
- 
-        function getError(value) {
-            if (value === '') return 'Le mot de passe est obligatoire.';
-            if (!allowedChars.test(value)) return 'Caractère non autorisé dans le mot de passe.';
-            if (repeatedChars.test(value)) return 'Le mot de passe ne doit pas contenir 3 caractères identiques à la suite.';
-            if (sequences.test(value)) return 'Le mot de passe ne doit pas contenir de suite (123, abc, azerty, qwerty…).';
-            return '';
-        }
- 
-        function validate() {
-            var error = getError(input.value);
-            input.setCustomValidity(error);
-            feedback.textContent = error;
-            input.classList.toggle('is-invalid', error !== '');
-            input.classList.toggle('is-valid', error === '');
-            return error === '';
-        }
- 
-        input.addEventListener('input', validate);
-        form.addEventListener('submit', function (event) {
-            if (!validate()) {
-                event.preventDefault();
-                input.focus();
+    // Suites de 3 caractères ou plus, dans les deux sens
+    var rows = [
+        'abcdefghijklmnopqrstuvwxyz',
+        '0123456789',
+        '1234567890',
+        'azertyuiop',
+        'qsdfghjklm',
+        'wxcvbn',
+        'qwertyuiop',
+        'asdfghjkl',
+        'zxcvbnm'
+    ];
+    var triples = [];
+    rows.forEach(function (row) {
+        [row, row.split('').reverse().join('')].forEach(function (seq) {
+            for (var i = 0; i <= seq.length - 3; i++) {
+                triples.push(seq.substr(i, 3));
             }
         });
-    })();
-    </script>
-
+    });
+    var sequences = new RegExp(triples.join('|'), 'i');
+ 
+    function getError(value) {
+        if (value === '') return 'Le mot de passe est obligatoire.';
+        if (!allowedChars.test(value)) return 'Caractère non autorisé dans le mot de passe.';
+        if (repeatedChars.test(value)) return 'Le mot de passe ne doit pas contenir 3 caractères identiques à la suite.';
+        if (sequences.test(value)) return 'Le mot de passe ne doit pas contenir de suite (123, abc, azerty, qwerty…).';
+        return '';
+    }
+ 
+    function validate() {
+        var error = getError(input.value);
+        input.setCustomValidity(error);
+        feedback.textContent = error;
+        input.classList.toggle('is-invalid', error !== '');
+        input.classList.toggle('is-valid', error === '');
+        return error === '';
+    }
+ 
+    input.addEventListener('input', validate);
+    form.addEventListener('submit', function (event) {
+        if (!validate()) {
+            event.preventDefault();
+            input.focus();
+        }
+    });
+})();
+</script>
+{% endverbatim %}
 </body>
-
 {% endblock %} 
-
