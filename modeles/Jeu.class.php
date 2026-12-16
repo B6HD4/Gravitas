@@ -1,9 +1,5 @@
 <?php
 
-namespace modeles;
-/**
- *
- */
 class Jeu
 {
         /**

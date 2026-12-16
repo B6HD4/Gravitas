@@ -17,6 +17,7 @@ class BadgeDao{
         $this->pdo = $pdo;
     }
 
+
     public function find(?string $id): ?Badge
     {
         $sql="SELECT * FROM BADGE WHERE idBadge= :id";
@@ -36,7 +37,7 @@ class BadgeDao{
         return $Badges;
     }
 
-    public function findAssoc(?int $id): ?array
+    public function findAssoc(?string $id): ?array
     {
         $sql="SELECT * FROM BADGE WHERE idBadge= :id";
         $pdoStatement = $this->pdo->prepare($sql);
