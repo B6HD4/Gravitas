@@ -8,7 +8,7 @@ class Article {
     /** 
     * @var string|null 
     */
-    private string|null $id;
+    private string|null $idArticle;
 
     /** 
     * @var string|null 
@@ -23,7 +23,7 @@ class Article {
     /** 
     * @var string|null 
     */
-    private string|null $thematique_id;
+    private string|null $idThematique;
 
     /**
      * @param string|null $id
@@ -33,10 +33,10 @@ class Article {
      */
     public function __construct(?string $id = null, ?string $titre = null, ?string $contenu = null, ?string $thematique_id = null)
     {
-        $this->id = $id;
+        $this->idArticle = $id;
         $this->titre = $titre;
         $this->contenu = $contenu;
-        $this->thematique_id = $thematique_id;
+        $this->idThematique = $thematique_id;
     }
 
     /**
