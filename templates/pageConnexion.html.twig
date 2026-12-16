@@ -1,0 +1,39 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Connexion{% endblock %}
+
+{% block content %}
+<main class="mt-5">
+    <h2 class="mb-4">Connexion</h2>
+
+    {% if warning %}
+        <div class="alert alert-warning" role="alert">
+            <strong>Attention :</strong> {{ warning }}
+        </div>
+    {% endif %}
+
+    <form action="controleur.php?controleur=connexion&amp;methode=connecter" method="post" novalidate>
+
+        <div class="mb-3">
+            <label for="identifiant" class="form-label">Identifiant (pseudo ou email)</label>
+            <input type="text" class="form-control{% if errors.identifiant is defined %} is-invalid{% endif %}" id="identifiant" name="identifiant"
+                   placeholder="Votre pseudo ou votre email" autocomplete="username" required maxlength="255" value="{{ identifiant|default('') }}">
+            {% if errors.identifiant is defined %}<div class="invalid-feedback">{{ errors.identifiant }}</div>{% endif %}
+        </div>
+
+        <div class="mb-3">
+            <label for="password" class="form-label">Mot de passe</label>
+            <input type="password" class="form-control{% if errors.password is defined %} is-invalid{% endif %}" id="password" name="password"
+                   autocomplete="current-password" required>
+            {% if errors.password is defined %}<div class="invalid-feedback">{{ errors.password }}</div>{% endif %}
+        </div>
+
+        <button type="submit" class="btn btn-primary">Se connecter</button>
+    </form>
+
+    <p class="mt-3">
+        Pas encore de compte ?
+        <a href="controleur.php?controleur=inscription&amp;methode=afficher">S'inscrire</a>
+    </p>
+</main>
+{% endblock %}
