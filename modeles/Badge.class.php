@@ -7,11 +7,7 @@ class Badge {
         /**
          * @var string|null
          */
-<<<<<<< HEAD
         private string|null $idBadge;
-=======
-        private string|null $idBadge = null;
->>>>>>> f63f0a8 (ajout du dao badge)
         /**
          * @var string|null
          */

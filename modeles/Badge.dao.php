@@ -17,7 +17,6 @@ class BadgeDao{
         $this->pdo = $pdo;
     }
 
-
     public function find(?string $id): ?Badge
     {
         $sql="SELECT * FROM BADGE WHERE idBadge= :id";

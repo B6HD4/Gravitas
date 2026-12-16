@@ -9,3 +9,5 @@ require_once 'modeles/bd.class.php';
 //Ajout des modèles
 require_once 'modeles/Badge.class.php';
 require_once 'modeles/Badge.dao.php';
+require_once 'modeles/Utilisateur.class.php';
+require_once 'modeles/Utilisateur.dao.php';
