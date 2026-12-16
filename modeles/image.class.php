@@ -8,7 +8,7 @@ class Image{
     /** 
     * @var string|null 
     */
-    private string|null $lien;
+    private string|null $lienImage;
 
     /** 
     * @var string|null 
@@ -22,7 +22,7 @@ class Image{
      */
     public function __construct(?string $lien = null, ?string $libelle = null)
     {
-        $this->lien = $lien;
+        $this->lienImage = $lien;
         $this->libelle = $libelle;
     }
 
