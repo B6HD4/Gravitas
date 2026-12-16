@@ -7,42 +7,63 @@ class Badge {
         /**
          * @var string|null
          */
-        private string|null $id = null;
+        private string|null $idBadge;
         /**
          * @var string|null
          */
-        private string|null $libelle = null;
+        private string|null $libelle;
         /**
          * @var string|null
          */
-        private string|null $lienImage = null;
+        private string|null $lienImage;
+        /**
+         * @var string|null
+         */
+        private string|null $idThematique;
 
         /**
-         * @param string|null $id
+         * @param string|null $idBadge
          * @param string|null $libelle
          * @param string|null $lienImage
+         * @param string|null $idThematique
          */
-        public function __construct(?string $id, ?string $libelle, ?string $lienImage)
+        public function __construct(?string $idBadge, ?string $libelle, ?string $lienImage, ?string $idThematique)
         {
-                $this->id = $id;
+                $this->idBadge = $idBadge;
                 $this->libelle = $libelle;
                 $this->lienImage = $lienImage;
+                $this->idThematique = $idThematique;
         }
 
         /**
          * @return string|null
          */
-        public function getId(): ?string
+        public function getIdThematique(): ?string
         {
-                return $this->id;
+                return $this->idThematique;
         }
 
         /**
-         * @param string|null $id
+         * @param string|null $idThematique
          */
-        public function setId(?string $id): void
+        public function setIdThematique(?string $idThematique): void
         {
-                $this->id = $id;
+                $this->idThematique = $idThematique;
+        }
+        /**
+         * @return string|null
+         */
+        public function getIdBadge(): ?string
+        {
+                return $this->idBadge;
+        }
+
+        /**
+         * @param string|null $idBadge
+         */
+        public function setIdBadge(?string $idBadge): void
+        {
+                $this->idBadge = $idBadge;
         }
 
         /**
