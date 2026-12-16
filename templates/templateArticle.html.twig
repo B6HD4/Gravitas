@@ -1,22 +1,30 @@
+
 {% extends 'base.html.twig' %}
+
 {% block content %}
 <!DOCTYPE html>
 <html lang="fr">
-<head> 
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ma page</title>
-    
-    <!-- Fichiers locaux depuis votre dossier node_modules -->
+
     <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css" />
     <link rel="stylesheet" href="../node_modules/grapesjs/dist/css/grapes.min.css" />
     <link rel="stylesheet" href="../css/style.css" />
-    
+
     <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
     </style>
 </head>
+
 <body>
+
     <div style="position: absolute; top: 10px; left: 10px; z-index: 9999;">
         <input
             type="text"
@@ -26,173 +34,638 @@
             class="form-control"
         />
     </div>
-    <div id="gjs">
-            <!-- Votre contenu par défaut au premier lancement -->
-            <div class="grid-container">
-                <titre>
-                    <h1>Titre de l'article</h1>
-                </titre>
-                <sommaire>
-                    <h2>Sommaire :</h2>
-                    <p>Intro</p>
-                    <p>Chap 1</p>
-                    <p>Chap n</p>
-                    <p>Lien vers les sources</p>
-                </sommaire>
-                <article>
-                    <p>Contenu de l'article :<br><br> 
-                        « Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, 
-                        ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, 
-                        enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. 
-                        Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. 
-                        Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. 
-                        Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
-                        Ut velit mauris, egestas sed, gravida nec, ornare ut, mi. 
-                        Aenean ut orci vel massa suscipit pulvinar. Nulla sollicitudin. Fusce varius, ligula non tempus aliquam, nunc turpis ullamcorper nibh, 
-                        in tempus sapien eros vitae ligula. Pellentesque rhoncus nunc et augue. Integer id felis. Curabitur aliquet pellentesque diam. Integer quis metus vitae elit lobortis egestas. 
-                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Morbi vel erat non mauris convallis vehicula. Nulla et sapien. Integer tortor tellus, aliquam faucibus, convallis id,
-                        congue eu, quam. Mauris ullamcorper felis vitae erat. Proin feugiat, augue non elementum posuere, metus purus iaculis lectus, et tristique ligula justo vitae magna.
 
-                        Aliquam convallis sollicitudin purus. Praesent aliquam, enim at fermentum mollis, ligula massa adipiscing nisl, ac euismod nibh nisl eu lectus. 
-                        Fusce vulputate sem at sapien. Vivamus leo. Aliquam euismod libero eu enim. Nulla nec felis sed leo placerat imperdiet. Aenean suscipit nulla in justo. 
-                        Suspendisse cursus rutrum augue. Nulla tincidunt tincidunt mi. Curabitur iaculis, lorem vel rhoncus faucibus, felis magna fermentum augue, 
-                        et ultricies lacus lorem varius purus. Curabitur eu amet. » 
-                    </p>
-                </article>
-                <aside>
-                    <p>Image D'illustration</p>
-                    <button class="btn btn-primary">Cliquez ici pour accéder au jeu</button>
-                </aside>
-            </div>
+    <div id="gjs">
+        <div class="grid-container">
+
+            <titre>
+                <h1>Titre de l'article</h1>
+            </titre>
+
+            <sommaire>
+                <h2>Sommaire :</h2>
+                <p>Intro</p>
+                <p>Chap 1</p>
+                <p>Chap n</p>
+                <p>Lien vers les sources</p>
+            </sommaire>
+
+            <article>
+                <p>
+                    Contenu de l'article :<br><br>
+                    « Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Sed non risus. Suspendisse lectus tortor, dignissim sit amet,
+                    adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam.
+                    Maecenas ligula massa, varius a, semper congue, euismod non, mi.
+                    Proin porttitor, orci nec nonummy molestie, enim est eleifend mi,
+                    non fermentum diam nisl sit amet erat. Duis semper.
+                    Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim.
+                    Pellentesque congue. »
+                </p>
+            </article>
+
+            <aside>
+                <p>Image D'illustration</p>
+                <button class="btn btn-primary">
+                    Cliquez ici pour accéder au jeu
+                </button>
+            </aside>
+
+        </div>
     </div>
 
-    <!-- Script local depuis votre dossier node_modules -->
     <script src="../node_modules/grapesjs/dist/grapes.min.js"></script>
 
-    <script type="text/javascript">
-       const editor = grapesjs.init({
-        container: '#gjs',
-        fromElement: true,
-        height: '100vh',
-        width: 'auto',
-        storageManager: false,
+    <script>
 
-        canvas: {
-            styles: [
-                '../node_modules/bootstrap/dist/css/bootstrap.css',
-                '../src/style.css'
-            ]
-        },
+        // =====================================================
+        // 1. PLUGIN PERSONNALISÉ QUIZ
+        // =====================================================
 
-        canvasCss: `
-            titre, sommaire {
-                display: block;
-            }
+        const quizPlugin = (editor) => {
 
-            .grid-container {
-                margin-left: 2% !important;
-                margin-right: 2% !important;
-                column-gap: 20px !important;
-                grid-template-columns: 1fr 4fr 1fr !important;
-            }
-        `
-    });
-    // Ajouter le bouton Enregistrer
-    editor.Panels.addButton('options', {
-        id: 'save-page',
-        label: '💾 Enregistrer',
-        command: 'save-page'
-    });
+            // =====================================================
+            // 1. CONTENEUR D'UNE QUESTION COMPLÈTE
+            // =====================================================
 
-    editor.Commands.add('save-page', {
-        async run(editor) {
+            editor.DomComponents.addType('quiz-item', {
+                model: {
+                    defaults: {
+                        tagName: 'div',
+                        name: 'Question complète',
+                        classes: ['quiz-item'],
+                        draggable: '.quiz-container',
+                        droppable: true,
 
-            // Récupérer le nom choisi
-            let filename = document.getElementById('filename').value.trim();
+                        attributes: {
+                            'data-correct-values': '[]'
+                        },
 
-            if (!filename) {
-                alert('Veuillez saisir un nom de fichier');
-                return;
-            }
+                        components: [
+                            { type: 'quiz-question' },
+                            { type: 'quiz-answers' },
+                            {
+                                tagName: 'button',
+                                name: 'Bouton Valider',
+                                classes: ['quiz-submit', 'btn', 'btn-primary'],
+                                attributes: { type: 'button' },
+                                components: 'Valider'
+                            },
+                            {
+                                tagName: 'p',
+                                name: 'Résultat',
+                                classes: ['quiz-feedback'],
+                                attributes: { 'aria-live': 'polite' }
+                            }
+                        ]
+                    }
+                }
+            });
 
-            // Autoriser uniquement lettres, chiffres, tirets et underscores
-            filename = filename.replace(/[^a-zA-Z0-9_-]/g, '');
 
-            if (!filename) {
-                alert('Nom de fichier invalide');
-                return;
-            }
+            // =====================================================
+            // 2. QUESTION
+            // =====================================================
 
-            const cssCanvas = `
+            editor.DomComponents.addType('quiz-question', {
+                model: {
+                    defaults: {
+                        tagName: 'h3',
+                        name: 'Question Quiz',
+                        classes: ['quiz-question'],
+                        components: 'Quelle est votre question ?',
+                        editable: true,
+                        draggable: '.quiz-item',
+
+                        traits: [
+                            {
+                                type: 'text',
+                                name: 'data-question',
+                                label: 'Identifiant de la question'
+                            }
+                        ]
+                    }
+                }
+            });
+
+
+            // =====================================================
+            // 3. RÉPONSE
+            // =====================================================
+
+            editor.DomComponents.addType('quiz-answer', {
+                model: {
+                    defaults: {
+                        tagName: 'label',
+                        name: 'Réponse Quiz',
+                        classes: ['quiz-answer'],
+                        draggable: '.quiz-answers',
+
+                        attributes: {
+                            'data-value': 'reponse-1',
+                            'data-correct': 'false'
+                        },
+
+                        components: [
+                            {
+                                tagName: 'input',
+                                attributes: {
+                                    type: 'checkbox',
+                                    value: 'reponse-1'
+                                }
+                            },
+                            {
+                                type: 'text',
+                                tagName: 'span',
+                                classes: ['quiz-answer-text'],
+                                editable: true,
+                                components: 'Ma réponse'
+                            }
+                        ],
+
+                        traits: [
+                            {
+                                type: 'text',
+                                name: 'data-value',
+                                label: 'Valeur de la réponse'
+                            },
+                            {
+                                type: 'checkbox',
+                                name: 'data-correct',
+                                label: 'Bonne réponse',
+                                valueTrue: 'true',
+                                valueFalse: 'false',
+                                changeProp: false
+                            }
+                        ]
+                    },
+
+                    init() {
+                        this.on('change:attributes', this.updateAnswerValue);
+                        this.on('change:attributes', this.updateCorrectAnswer);
+                    },
+
+                    updateAnswerValue() {
+                        const value = this.getAttributes()['data-value'] || '';
+                        const input = this.components().at(0);
+
+                        if (input) {
+                            input.addAttributes({ value: value });
+                        }
+                    },
+
+                    updateCorrectAnswer() {
+
+                        const attributes = this.getAttributes();
+
+                        const isCorrect =
+                            attributes['data-correct'] === true ||
+                            attributes['data-correct'] === 'true';
+
+                        if (!isCorrect) return;
+
+                        // Retrouver la question complète
+                        let parent = this.parent();
+
+                        while (parent && !parent.is('quiz-item')) {
+                            parent = parent.parent();
+                        }
+
+                        if (!parent) return;
+
+                        // Récupérer toutes les réponses de cette question
+                        const answers = parent.findType('quiz-answer');
+
+                        // Décocher les autres réponses
+                        answers.forEach((answer) => {
+
+                            if (answer !== this) {
+
+                                answer.addAttributes({
+                                    'data-correct': 'false'
+                                });
+
+                            }
+
+                        });
+
+                    }
+                }
+            });
+
+
+            // =====================================================
+            // 4. LISTE DES RÉPONSES
+            // =====================================================
+
+            editor.DomComponents.addType('quiz-answers', {
+                model: {
+                    defaults: {
+                        tagName: 'div',
+                        name: 'Liste des réponses',
+                        classes: ['quiz-answers'],
+                        draggable: '.quiz-item',
+                        droppable: 'label.quiz-answer',
+
+                        components: [
+                            { type: 'quiz-answer' }
+                        ]
+                    }
+                }
+            });
+
+
+            // =====================================================
+            // 5. QUIZ PRINCIPAL
+            // =====================================================
+
+            editor.DomComponents.addType('quiz', {
+                model: {
+                    defaults: {
+                        tagName: 'div',
+                        name: 'Quiz',
+                        classes: ['quiz-container'],
+
+                        style: {
+                            display: 'block',
+                            width: 'auto',
+                            height: 'auto',
+                            padding: '20px',
+                            border: '1px solid #cccccc',
+                            'border-radius': '8px',
+                            'background-color': '#ffffff',
+                            'box-sizing': 'border-box'
+                        },
+
+                        components: [
+                            {
+                                type: 'quiz-item',
+                                components: [
+                                    {
+                                        type: 'quiz-question',
+                                        components: 'Quelle est la capitale de la France ?'
+                                    },
+                                    {
+                                        type: 'quiz-answers',
+                                        components: [
+                                            {
+                                                type: 'quiz-answer',
+                                                attributes: {
+                                                    'data-value': 'lyon',
+                                                    'data-correct': 'false'
+                                                },
+                                                components: [
+                                                    {
+                                                        tagName: 'input',
+                                                        attributes: {
+                                                            type: 'checkbox',
+                                                            value: 'lyon'
+                                                        }
+                                                    },
+                                                    {
+                                                        type: 'text',
+                                                        tagName: 'span',
+                                                        classes: ['quiz-answer-text'],
+                                                        editable: true,
+                                                        components: 'Lyon'
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                type: 'quiz-answer',
+                                                attributes: {
+                                                    'data-value': 'paris',
+                                                    'data-correct': 'false'
+                                                },
+                                                components: [
+                                                    {
+                                                        tagName: 'input',
+                                                        attributes: {
+                                                            type: 'checkbox',
+                                                            value: 'paris'
+                                                        }
+                                                    },
+                                                    {
+                                                        type: 'text',
+                                                        tagName: 'span',
+                                                        classes: ['quiz-answer-text'],
+                                                        editable: true,
+                                                        components: 'Paris'
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                type: 'quiz-answer',
+                                                attributes: {
+                                                    'data-value': 'marseille',
+                                                    'data-correct': 'false'
+                                                },
+                                                components: [
+                                                    {
+                                                        tagName: 'input',
+                                                        attributes: {
+                                                            type: 'checkbox',
+                                                            value: 'marseille'
+                                                        }
+                                                    },
+                                                    {
+                                                        type: 'text',
+                                                        tagName: 'span',
+                                                        classes: ['quiz-answer-text'],
+                                                        editable: true,
+                                                        components: 'Marseille'
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        tagName: 'button',
+                                        classes: ['quiz-submit', 'btn', 'btn-primary'],
+                                        attributes: { type: 'button' },
+                                        components: 'Valider'
+                                    },
+                                    {
+                                        tagName: 'p',
+                                        classes: ['quiz-feedback'],
+                                        attributes: { 'aria-live': 'polite' }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            });
+
+
+            // =====================================================
+            // 6. BLOCS DISPONIBLES
+            // =====================================================
+
+            editor.BlockManager.add('quiz-block', {
+                label: '📝 Quiz',
+                category: 'Éléments interactifs',
+                content: { type: 'quiz' }
+            });
+
+            editor.BlockManager.add('quiz-item-block', {
+                label: '❓ Question complète',
+                category: 'Éléments interactifs',
+                content: { type: 'quiz-item' }
+            });
+
+            editor.BlockManager.add('quiz-answer-block', {
+                label: '☑️ Réponse Quiz',
+                category: 'Éléments interactifs',
+                content: { type: 'quiz-answer' }
+            });
+
+        };
+
+
+        // =====================================================
+        // 2. INITIALISATION DE GRAPESJS
+        // =====================================================
+
+        const editor = grapesjs.init({
+
+            container: '#gjs',
+            fromElement: true,
+            height: '100vh',
+            width: 'auto',
+            storageManager: false,
+
+            plugins: [quizPlugin],
+
+            canvas: {
+                styles: [
+                    '../node_modules/bootstrap/dist/css/bootstrap.css',
+                    '../src/style.css'
+                ]
+            },
+
+            canvasCss: `
+
                 titre, sommaire {
                     display: block;
                 }
 
                 .grid-container {
-                    display: grid;
-                    margin-left: 2%;
-                    margin-right: 2%;
-                    column-gap: 20px;
-                    grid-template-columns: 1fr 4fr 1fr;
+                    margin-left: 2% !important;
+                    margin-right: 2% !important;
+                    column-gap: 20px !important;
+                    grid-template-columns: 1fr 4fr 1fr !important;
                 }
-            `;
 
-            const response = await fetch('save.php', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({
-                    filename: filename,
-                    html: editor.getHtml(),
-                    css: editor.getCss(),
-                    cssCanvas: cssCanvas,
-                    projectData: editor.getProjectData()
-                })
-            });
+                .quiz-answer {
+                    display: block;
+                    margin: 10px 0;
+                    cursor: pointer;
+                }
 
-            const result = await response.json();
+                .quiz-answer input {
+                    margin-right: 8px;
+                }
 
-            if (result.success) {
-                alert('Page enregistrée avec succès : ' + filename + '.html');
-            } else {
-                alert('Erreur lors de la sauvegarde');
+                .quiz-feedback {
+                    margin-top: 12px;
+                    font-weight: bold;
+                }
+
+            `
+        });
+
+
+        // =====================================================
+        // 3. COMMANDE POUR OUVRIR LE TRAIT MANAGER
+        // =====================================================
+
+        editor.Commands.add('open-quiz-traits', {
+
+            run(editor) {
+
+                const selected = editor.getSelected();
+
+                if (!selected || selected.get('type') !== 'quiz') {
+
+                    alert(
+                        'Veuillez sélectionner un quiz avant de modifier ses paramètres.'
+                    );
+
+                    return;
+                }
+
+                editor.runCommand('open-tm');
+
             }
+
+        });
+
+
+        // =====================================================
+        // 4. BOUTONS DANS LES PANNEAUX
+        // =====================================================
+
+        editor.Panels.addButton('options', {
+
+            id: 'quiz-settings',
+            label: '⚙️ Paramètres Quiz',
+            command: 'open-quiz-traits',
+
+            attributes: {
+                title: 'Configurer le quiz sélectionné'
+            }
+
+        });
+
+        editor.Panels.addButton('options', {
+
+            id: 'save-page',
+            label: '💾 Enregistrer',
+            command: 'save-page'
+
+        });
+
+
+        // =====================================================
+        // 5. COMMANDE DE SAUVEGARDE
+        // =====================================================
+
+        editor.Commands.add('save-page', {
+
+            async run(editor) {
+
+                let filename = document
+                    .getElementById('filename')
+                    .value
+                    .trim();
+
+                if (!filename) {
+                    alert('Veuillez saisir un nom de fichier');
+                    return;
+                }
+
+                filename = filename.replace(/[^a-zA-Z0-9_-]/g, '');
+
+                if (!filename) {
+                    alert('Nom de fichier invalide');
+                    return;
+                }
+
+                const cssCanvas = `
+
+                    titre, sommaire {
+                        display: block;
+                    }
+
+                    .grid-container {
+                        display: grid;
+                        margin-left: 2%;
+                        margin-right: 2%;
+                        column-gap: 20px;
+                        grid-template-columns: 1fr 4fr 1fr;
+                    }
+
+                `;
+
+                const response = await fetch('save.php', {
+
+                    method: 'POST',
+
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+
+                    body: JSON.stringify({
+
+                        filename: filename,
+                        html: editor.getHtml(),
+                        css: editor.getCss(),
+                        cssCanvas: cssCanvas,
+                        projectData: editor.getProjectData()
+
+                    })
+
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+
+                    alert(
+                        'Page enregistrée avec succès : ' +
+                        filename +
+                        '.html'
+                    );
+
+                } else {
+
+                    alert('Erreur lors de la sauvegarde');
+
+                }
+
+            }
+
+        });
+
+
+        // =====================================================
+        // 6. FONCTION DE CHARGEMENT
+        // =====================================================
+
+        async function chargerProjet() {
+
+            try {
+
+                const filename = document
+                    .getElementById('filename')
+                    .value
+                    .trim();
+
+                const response = await fetch(
+
+                    'load.php?filename=' +
+                    encodeURIComponent(filename) +
+                    '&t=' +
+                    Date.now()
+
+                );
+
+                if (!response.ok) {
+
+                    console.log('Aucun projet sauvegardé');
+                    return;
+
+                }
+
+                const projectData = await response.json();
+
+                if (!projectData || !projectData.pages) {
+
+                    console.log('Données du projet invalides');
+                    return;
+
+                }
+
+                editor.loadProjectData(projectData);
+
+                console.log('Projet restauré avec succès');
+
+            } catch (error) {
+
+                console.error(
+                    'Erreur de chargement :',
+                    error
+                );
+
+            }
+
         }
-    });
-    async function chargerProjet() {
 
-        try {
-            const filename = document.getElementById('filename').value.trim();
+        chargerProjet();
 
-            const response = await fetch(
-                'load.php?filename=' + encodeURIComponent(filename) + '&t=' + Date.now()
-            );
-
-            if (!response.ok) {
-                console.log('Aucun projet sauvegardé');
-                return;
-            }
-
-            const projectData = await response.json();
-
-            if (!projectData || !projectData.pages) {
-                console.log('Données du projet invalides');
-                return;
-            }
-
-            editor.loadProjectData(projectData);
-
-            console.log('Projet restauré avec succès');
-
-        } catch (error) {
-            console.error('Erreur de chargement :', error);
-        }
-    }
-
-    chargerProjet();
     </script>
+
 </body>
 </html>
-
 {% endblock %}
