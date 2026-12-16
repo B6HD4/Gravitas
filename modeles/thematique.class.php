@@ -7,7 +7,7 @@ class Thematique {
     /**
      * @var string|null
      */
-    private string|null $id;
+    private string|null $idThematique;
     /**
      * @var string|null
      */
@@ -20,7 +20,7 @@ class Thematique {
      */
     public function __construct(?string $id = null, ?string $libelle = null)
     {
-        $this->id = $id;
+        $this->idThematique = $id;
         $this->libelle = $libelle;
     }
 
