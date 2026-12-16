@@ -1,9 +1,9 @@
 <?php
-require_once 'vendor/autoload.php';
+/*require_once 'vendor/autoload.php';
 require_once 'config/constantes.php';
 require_once 'config/twig.php';
 require_once 'modeles/bd.class.php';
-
+*/
 //Ajout des contrôleurs
 
 //Ajout des modèles
@@ -11,8 +11,8 @@ require_once 'modeles/bd.class.php';
 
 // Code commun à toutes les pages : remplace l'ancien controleur.php
 
-require_once __DIR__ . '/../vendor/autoload.php';
-require_once __DIR__ . '/../config/constantes.php'; // DB_HOST, DB_NAME, DB_USER, DB_PASS, WEBSITE_*...
+require_once __DIR__ . '/vendor/autoload.php';
+require_once __DIR__ . '/config/constantes.php'; // DB_HOST, DB_NAME, DB_USER, DB_PASS, WEBSITE_*...
 
 use Twig\Extra\Intl\IntlExtension;
 

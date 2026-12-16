@@ -26,7 +26,7 @@
                     {# On retire le HTML (l'éditeur GrapesJS en génère) et on coupe l'extrait #}
                     <p>{{ articleDuJour.get_contenu()|striptags|slice(0, 200) }}…</p>
                     <a class="btn btn-primary"
-                       href="index.php?controleur=article&methode=afficher&id={{ articleDuJour.get_id() }}">
+                       href="index.php?controleur=Article&methode=afficher&id={{ articleDuJour.get_id() }}">
                         Lire l'article
                     </a>
                 </article>
