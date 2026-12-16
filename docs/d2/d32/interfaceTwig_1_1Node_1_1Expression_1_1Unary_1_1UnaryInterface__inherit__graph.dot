@@ -1,0 +1,20 @@
+digraph "UnaryInterface"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="UnaryInterface",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="AbstractUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$df/df8/classTwig_1_1Node_1_1Expression_1_1Unary_1_1AbstractUnary.html",tooltip=" "];
+  Node2 -> Node3 [id="edge2_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="NegUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$d5/dec/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NegUnary.html",tooltip=" "];
+  Node2 -> Node4 [id="edge3_Node000002_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="NotUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$d1/de0/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NotUnary.html",tooltip=" "];
+  Node2 -> Node5 [id="edge4_Node000002_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="PosUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$dc/d9a/classTwig_1_1Node_1_1Expression_1_1Unary_1_1PosUnary.html",tooltip=" "];
+  Node2 -> Node6 [id="edge5_Node000002_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="SpreadUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$d2/ddc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1SpreadUnary.html",tooltip=" "];
+  Node2 -> Node7 [id="edge6_Node000002_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="StringCastUnary",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",URL="$df/dcc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1StringCastUnary.html",tooltip=" "];
+}

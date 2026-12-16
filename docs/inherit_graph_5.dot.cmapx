@@ -1,0 +1,7 @@
+<map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
+<area shape="rect" id="Node000000" href="$de/d1b/classTwig_1_1Profiler_1_1Dumper_1_1BaseDumper.html" title=" " alt="" coords="5,31,103,57"/>
+<area shape="rect" id="Node000001" href="$dc/dd0/classTwig_1_1Profiler_1_1Dumper_1_1HtmlDumper.html" title=" " alt="" coords="151,5,246,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="117,30,153,26,148,28,119,35"/>
+<area shape="rect" id="Node000002" href="$d2/dc8/classTwig_1_1Profiler_1_1Dumper_1_1TextDumper.html" title=" " alt="" coords="152,56,244,83"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="118,53,155,61,149,62,118,58"/>
+</map>

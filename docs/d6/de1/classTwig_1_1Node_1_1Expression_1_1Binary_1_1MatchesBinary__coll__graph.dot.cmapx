@@ -1,0 +1,22 @@
+<map id="MatchesBinary" name="MatchesBinary">
+<area shape="rect" id="Node000001" title=" " alt="" coords="326,304,434,331"/>
+<area shape="rect" id="Node000002" href="$db/dc2/classTwig_1_1Node_1_1Expression_1_1Binary_1_1AbstractBinary.html" title=" " alt="" coords="166,229,273,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="262,260,354,303,349,304,261,265"/>
+<area shape="rect" id="Node000003" href="$dc/d87/classTwig_1_1Node_1_1Expression_1_1AbstractExpression.html" title=" " alt="" coords="5,155,141,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,186,196,227,192,230,112,191"/>
+<area shape="rect" id="Node000004" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="47,80,99,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="74,120,76,155,70,154,72,125"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="12,5,134,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="65,45,69,80,63,79,64,50"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="82,45,83,80,77,79,81,50"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="158,5,238,32"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="162,42,97,81,93,77,165,38"/>
+<area shape="rect" id="Node000007" href="$d8/d6e/interfaceTwig_1_1Node_1_1Expression_1_1Binary_1_1BinaryInterface.html" title=" " alt="" coords="165,155,274,181"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="221,195,222,230,217,228,218,199"/>
+<area shape="rect" id="Node000008" href="$d1/d0d/interfaceTwig_1_1Node_1_1Expression_1_1ReturnBoolInterface.html" title=" " alt="" coords="311,229,448,256"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="382,270,382,305,378,302,378,274"/>
+<area shape="rect" id="Node000009" href="$d1/d97/interfaceTwig_1_1Node_1_1Expression_1_1ReturnPrimitiveTypeInterface.html" title=" " alt="" coords="298,155,488,181"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="390,195,384,231,380,227,386,199"/>
+<area shape="rect" id="Node000010" href="$df/d5f/interfaceTwig_1_1Node_1_1CoercesChildrenToStringInterface.html" title=" " alt="" coords="472,229,690,256"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="534,261,416,306,414,301,529,262"/>
+</map>
