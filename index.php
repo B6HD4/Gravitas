@@ -1,18 +1,7 @@
 <?php
 
-require_once __DIR__ . '/include.php';
+require_once 'include.php';
 
-try {
-    $controllerName = $_GET['controleur'] ?? 'accueil';
-    $methode        = $_GET['methode'] ?? 'afficher';
-
-    $controller = ControllerFactory::getController($controllerName, $loader, $twig);
-    $controller->call($methode);
-
-} catch (Throwable $e) {
-    die('Erreur : ' . $e->getMessage());
-}
-/*
 try {
         $controllerName = $_GET['controleur'] ?? '';
 
@@ -20,7 +9,7 @@ try {
 
         // Page d'accueil
         if (($controllerName == '') && ($methode == '')) {
-                $controllerName = ' controller_accueil.class.php';
+                $controllerName = 'Accueil';
                 $methode = 'afficher()';
         }
 
@@ -38,4 +27,4 @@ try {
 } catch (Exception $e) {
         die("Error : {$e->getMessage()}");
 }
-*/
+?>

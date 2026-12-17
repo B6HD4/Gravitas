@@ -92,4 +92,5 @@ class ArticleDao{
         $article = $pdoStatement->fetch();
         return $article ?: null;
     }
+    //Faire la doc
 }
