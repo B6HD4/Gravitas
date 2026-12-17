@@ -1,0 +1,23 @@
+{% extends "base.html.twig" %}
+
+{% block content %}
+
+<body>
+    <div class="container mt-5">
+        <h2 class="mb-4">Inscription à la Newsletter</h2>
+        <form action="inscription_newsletter.php" method="post" novalidate>
+
+            <div class="mb-3">  
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="identifiant@domaine.com" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">S'inscrire</button>
+        </form>
+    </div>
+
+</body>
+
+
+
+{% endblock %}
