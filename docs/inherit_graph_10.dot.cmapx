@@ -1,0 +1,15 @@
+<map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
+<area shape="rect" id="Node000000" href="$db/d98/interfaceTwig_1_1Cache_1_1CacheInterface.html" title=" " alt="" coords="38,31,149,57"/>
+<area shape="rect" id="Node000001" href="$df/d73/classTwig_1_1Cache_1_1ChainCache.html" title=" " alt="" coords="245,5,338,32"/>
+<area shape="poly" id="edge217_Node000000_Node000001" title=" " alt="" coords="163,32,247,23,242,26,165,38"/>
+<area shape="rect" id="Node000003" href="$d7/d2b/classTwig_1_1Cache_1_1FilesystemCache.html" title=" " alt="" coords="230,56,353,83"/>
+<area shape="poly" id="edge218_Node000000_Node000003" title=" " alt="" coords="164,50,232,61,227,62,164,56"/>
+<area shape="rect" id="Node000005" href="$da/dee/classTwig_1_1Cache_1_1NullCache.html" title=" " alt="" coords="250,107,332,133"/>
+<area shape="poly" id="edge220_Node000000_Node000005" title=" " alt="" coords="163,60,183,67,231,92,258,106,253,106,229,97,181,72,163,65"/>
+<area shape="rect" id="Node000004" href="$d8/d25/classTwig_1_1Cache_1_1ReadOnlyFilesystemCache.html" title=" " alt="" coords="401,56,582,83"/>
+<area shape="poly" id="edge219_Node000003_Node000004" title=" " alt="" coords="368,67,403,69,398,70,369,72"/>
+<area shape="rect" id="Node000002" href="$db/de4/interfaceTwig_1_1Cache_1_1RemovableCacheInterface.html" title=" " alt="" coords="5,81,182,108"/>
+<area shape="poly" id="edge221_Node000002_Node000001" title=" " alt="" coords="162,74,181,67,229,42,253,34,258,32,231,46,183,72,164,79"/>
+<area shape="poly" id="edge222_Node000002_Node000003" title=" " alt="" coords="197,79,232,77,226,78,198,84"/>
+<area shape="poly" id="edge223_Node000002_Node000005" title=" " alt="" coords="197,105,252,115,247,115,197,111"/>
+</map>

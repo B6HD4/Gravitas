@@ -360,7 +360,10 @@ WARN_LOGFILE           =
 
 INPUT                  = src \
                          templates \
-                         README.md
+                         README.md \
+                         css \
+                         modeles \
+                         controllers
 
 
 INPUT_ENCODING         = UTF-8

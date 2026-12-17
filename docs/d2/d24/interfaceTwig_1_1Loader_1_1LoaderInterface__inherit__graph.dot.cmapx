@@ -1,0 +1,9 @@
+<map id="LoaderInterface" name="LoaderInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="113,5,224,32"/>
+<area shape="rect" id="Node000002" href="$d2/d32/classTwig_1_1Loader_1_1ArrayLoader.html" title=" " alt="" coords="5,80,97,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,41,73,82,70,77,133,39"/>
+<area shape="rect" id="Node000003" href="$dc/d1f/classTwig_1_1Loader_1_1ChainLoader.html" title=" " alt="" coords="121,80,216,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="170,46,171,81,166,78,166,50"/>
+<area shape="rect" id="Node000004" href="$d0/d0b/classTwig_1_1Loader_1_1FilesystemLoader.html" title=" " alt="" coords="240,80,364,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="205,37,281,79,276,80,204,42"/>
+</map>

@@ -1,0 +1,20 @@
+<map id="NotUnary" name="NotUnary">
+<area shape="rect" id="Node000001" title=" " alt="" coords="252,304,329,331"/>
+<area shape="rect" id="Node000002" href="$df/df8/classTwig_1_1Node_1_1Expression_1_1Unary_1_1AbstractUnary.html" title=" " alt="" coords="166,229,271,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="243,265,281,304,275,303,241,270"/>
+<area shape="rect" id="Node000003" href="$dc/d87/classTwig_1_1Node_1_1Expression_1_1AbstractExpression.html" title=" " alt="" coords="5,155,141,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,186,195,227,190,230,111,191"/>
+<area shape="rect" id="Node000004" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="47,80,99,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="74,120,76,155,70,154,72,125"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="12,5,134,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="65,45,69,80,63,79,64,50"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="82,45,83,80,77,79,81,50"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="158,5,238,32"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="162,42,97,81,93,77,165,38"/>
+<area shape="rect" id="Node000007" href="$de/d65/interfaceTwig_1_1Node_1_1Expression_1_1Unary_1_1UnaryInterface.html" title=" " alt="" coords="165,155,272,181"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="220,195,221,230,216,228,217,199"/>
+<area shape="rect" id="Node000008" href="$d1/d0d/interfaceTwig_1_1Node_1_1Expression_1_1ReturnBoolInterface.html" title=" " alt="" coords="308,229,446,256"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="353,265,306,306,304,301,348,267"/>
+<area shape="rect" id="Node000009" href="$d1/d97/interfaceTwig_1_1Node_1_1Expression_1_1ReturnPrimitiveTypeInterface.html" title=" " alt="" coords="296,155,487,181"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="388,195,382,231,377,227,384,199"/>
+</map>

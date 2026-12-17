@@ -1,0 +1,29 @@
+<map id="LastModifiedExtensionInterface" name="LastModifiedExtensionInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="184,259,388,285"/>
+<area shape="rect" id="Node000003" href="$d0/d02/classTwig_1_1Extension_1_1AbstractExtension.html" title=" " alt="" coords="436,259,564,285"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="403,269,438,271,433,273,405,275"/>
+<area shape="rect" id="Node000002" href="$dd/dbf/interfaceTwig_1_1Extension_1_1ExtensionInterface.html" title=" " alt="" coords="5,259,136,285"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,270,185,271,181,273,153,274"/>
+<area shape="rect" id="Node000004" href="$de/d38/classTwig_1_1Extension_1_1AttributeExtension.html" title=" " alt="" coords="632,5,760,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="505,242,517,199,538,145,569,90,588,64,611,42,634,30,629,34,614,46,592,68,573,93,543,147,523,200,510,245"/>
+<area shape="rect" id="Node000005" href="$d7/dad/classTwig_1_1Extension_1_1CoreExtension.html" title=" " alt="" coords="642,56,750,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="510,242,524,208,546,168,575,127,611,93,644,78,640,81,614,97,579,131,551,171,529,211,514,246"/>
+<area shape="rect" id="Node000006" href="$d9/d91/classTwig_1_1Extension_1_1DebugExtension.html" title=" " alt="" coords="637,107,755,133"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="516,244,555,193,581,166,611,143,639,132,635,135,614,148,585,170,559,196,520,248"/>
+<area shape="rect" id="Node000007" href="$d1/dfe/classTwig_1_1Extension_1_1EscaperExtension.html" title=" " alt="" coords="632,157,760,184"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="528,247,566,220,611,194,643,183,639,186,613,198,569,224,531,251"/>
+<area shape="rect" id="Node000008" href="$da/daf/classTwig_1_1Extension_1_1OptimizerExtension.html" title=" " alt="" coords="628,208,764,235"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="569,252,644,234,639,236,570,257"/>
+<area shape="rect" id="Node000009" href="$dd/db9/classTwig_1_1Extension_1_1ProfilerExtension.html" title=" " alt="" coords="636,259,756,285"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="579,269,638,271,633,273,580,275"/>
+<area shape="rect" id="Node000010" href="$dc/d97/classTwig_1_1Extension_1_1SandboxBridgeExtension.html" title=" " alt="" coords="612,309,780,336"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="569,287,644,308,639,309,570,293"/>
+<area shape="rect" id="Node000011" href="$d5/df6/classTwig_1_1Extension_1_1SandboxExtension.html" title=" " alt="" coords="631,360,761,387"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="530,292,569,320,613,346,644,359,638,359,611,350,566,324,529,298"/>
+<area shape="rect" id="Node000012" href="$d9/da7/classTwig_1_1Extension_1_1StagingExtension.html" title=" " alt="" coords="634,411,758,437"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="519,296,559,348,585,374,614,396,638,410,633,410,611,401,581,378,555,351,517,301"/>
+<area shape="rect" id="Node000013" href="$db/d0f/classTwig_1_1Extension_1_1StringLoaderExtension.html" title=" " alt="" coords="620,461,772,488"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="513,298,529,333,551,373,579,413,614,447,635,461,629,460,611,451,575,417,546,376,524,336,511,303"/>
+<area shape="rect" id="Node000014" href="$dd/d04/classTwig_1_1Extension_1_1YieldNotReadyExtension.html" title=" " alt="" coords="612,512,780,539"/>
+<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="509,298,523,344,543,397,573,451,592,476,614,498,633,512,628,511,611,502,588,480,569,454,538,399,517,345,506,303"/>
+</map>

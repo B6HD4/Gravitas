@@ -1,0 +1,25 @@
+<map id="Error" name="Error">
+<area shape="rect" id="Node000001" title=" " alt="" coords="133,104,182,131"/>
+<area shape="rect" id="Node000003" href="$df/d25/classTwig_1_1Error_1_1LoaderError.html" title=" " alt="" coords="235,28,323,55"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,93,229,64,252,53,248,57,231,69,190,97"/>
+<area shape="rect" id="Node000004" href="$db/d9c/classTwig_1_1Error_1_1RuntimeError.html" title=" " alt="" coords="230,79,328,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,107,232,101,227,104,198,112"/>
+<area shape="rect" id="Node000005" href="$d1/d08/classTwig_1_1Error_1_1SyntaxError.html" title=" " alt="" coords="234,129,324,156"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="197,123,236,132,231,134,198,128"/>
+<area shape="rect" id="Node000006" href="$d5/d5e/classTwig_1_1Sandbox_1_1SecurityError.html" title=" " alt="" coords="230,180,328,207"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="189,137,231,166,253,179,248,180,229,170,188,142"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,85,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,115,135,116,130,119,102,120"/>
+<area shape="rect" id="Node000007" href="$d9/de1/classTwig_1_1Sandbox_1_1SecurityNotAllowedFilterError.html" title=" " alt="" coords="388,5,554,48"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="324,168,326,166,343,139,349,112,355,86,362,72,375,58,394,47,390,50,378,62,367,75,360,87,354,114,348,141,330,170,328,173"/>
+<area shape="rect" id="Node000008" href="$d6/d29/classTwig_1_1Sandbox_1_1SecurityNotAllowedFunctionError.html" title=" " alt="" coords="378,72,564,115"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="321,169,327,166,350,145,375,124,402,114,397,116,378,129,354,149,330,170,324,174"/>
+<area shape="rect" id="Node000009" href="$d1/d88/classTwig_1_1Sandbox_1_1SecurityNotAllowedMethodError.html" title=" " alt="" coords="381,139,561,181"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="342,180,383,175,378,177,344,185"/>
+<area shape="rect" id="Node000010" href="$d1/d21/classTwig_1_1Sandbox_1_1SecurityNotAllowedPropertyError.html" title=" " alt="" coords="378,205,564,248"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="343,202,380,210,375,211,344,207"/>
+<area shape="rect" id="Node000011" href="$dd/db1/classTwig_1_1Sandbox_1_1SecurityNotAllowedTagError.html" title=" " alt="" coords="378,272,564,299"/>
+<area shape="poly" id="edge10_Node000006_Node000011" title=" " alt="" coords="308,214,341,237,377,258,410,272,404,271,375,262,338,241,307,219"/>
+<area shape="rect" id="Node000012" href="$da/d06/classTwig_1_1Sandbox_1_1SecurityNotAllowedTestError.html" title=" " alt="" coords="376,323,566,349"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="297,218,331,265,353,289,378,308,402,322,397,322,375,313,349,293,327,269,295,223"/>
+</map>

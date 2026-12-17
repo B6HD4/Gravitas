@@ -25,13 +25,21 @@
 var NAVTREE =
 [
   [ "Gravitas", "index.html", [
-    [ "README", "d0/d30/md_README.html", null ]
+    [ "README", "d0/d30/md_README.html", null ],
+    [ "Structures de données", "annotated.html", [
+      [ "Structures de données", "annotated.html", "annotated_dup" ],
+      [ "Index des structures de données", "classes.html", null ],
+      [ "Champs de donnée", "functions.html", [
+        [ "Tout", "functions.html", null ],
+        [ "Fonctions", "functions_func.html", null ]
+      ] ]
+    ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"d0/d30/md_README.html"
+"annotated.html"
 ];
 
 const SYNCONMSG = 'cliquez pour désactiver la synchronisation du panel';

@@ -1,0 +1,9 @@
+<map id="FilesystemCache" name="FilesystemCache">
+<area shape="rect" id="Node000001" title=" " alt="" coords="83,80,206,107"/>
+<area shape="rect" id="Node000004" href="$d8/d25/classTwig_1_1Cache_1_1ReadOnlyFilesystemCache.html" title=" " alt="" coords="54,155,235,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,121,147,156,142,153,143,124"/>
+<area shape="rect" id="Node000002" href="$db/d98/interfaceTwig_1_1Cache_1_1CacheInterface.html" title=" " alt="" coords="5,5,116,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,40,133,79,128,80,86,45"/>
+<area shape="rect" id="Node000003" href="$db/de4/interfaceTwig_1_1Cache_1_1RemovableCacheInterface.html" title=" " alt="" coords="140,5,317,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,41,161,82,157,78,200,44"/>
+</map>
