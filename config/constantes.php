@@ -1,6 +1,6 @@
 <?php
 
-$config_bd = parse_ini_file(__DIR__ . '../config/config.ini');
+$config_bd = parse_ini_file(__DIR__ . '/config.ini');
 
 if (!$config_bd) {
     print "erreur sur l'ouverture de config.ini";
@@ -13,7 +13,7 @@ define('DB_USER', $config_bd['user']);
 define('DB_PWD', $config_bd['pass']);
 define('DB_PREFIX', $config_bd['prefix_table']);
 
-$config_website = parse_ini_file(__DIR__ . '../config/webapp_infos.ini');
+$config_website = parse_ini_file(__DIR__ . '/webapp_infos.ini');
 
 if (!$config_website) {
     print "erreur sur l'ouverture de webapp_infos.ini";
