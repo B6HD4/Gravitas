@@ -1,0 +1,77 @@
+<map id="BinaryInterface" name="BinaryInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,892,115,919"/>
+<area shape="rect" id="Node000002" href="$db/dc2/classTwig_1_1Node_1_1Expression_1_1Binary_1_1AbstractBinary.html" title=" " alt="" coords="163,892,270,919"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,903,164,904,160,907,132,907"/>
+<area shape="rect" id="Node000003" href="$d7/dc6/classTwig_1_1Node_1_1Expression_1_1Binary_1_1AddBinary.html" title=" " alt="" coords="374,5,456,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="216,876,227,695,248,430,261,298,277,181,295,92,305,61,316,42,328,32,343,24,376,17,372,21,345,29,331,36,320,46,310,63,301,93,283,182,267,298,253,431,233,695,222,877"/>
+<area shape="rect" id="Node000004" href="$d8/d24/classTwig_1_1Node_1_1Expression_1_1Binary_1_1AndBinary.html" title=" " alt="" coords="374,56,456,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="214,876,215,716,225,481,237,360,255,248,281,156,297,120,316,93,328,82,343,75,376,68,372,72,345,80,331,87,320,96,302,123,286,158,260,250,242,361,230,482,220,716,220,877"/>
+<area shape="rect" id="Node000005" href="$d0/df6/classTwig_1_1Node_1_1Expression_1_1Binary_1_1BitwiseAndBinary.html" title=" " alt="" coords="353,107,477,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="215,876,216,725,228,505,240,392,258,288,283,203,298,169,316,144,332,130,354,123,351,127,335,135,320,147,303,172,288,205,263,289,246,393,233,506,222,725,220,877"/>
+<area shape="rect" id="Node000006" href="$de/d5e/classTwig_1_1Node_1_1Expression_1_1Binary_1_1BitwiseOrBinary.html" title=" " alt="" coords="358,157,473,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="215,876,218,734,231,530,243,425,261,328,285,249,299,218,316,194,335,180,359,172,355,176,337,185,320,198,304,221,290,251,266,330,249,426,236,530,223,735,220,877"/>
+<area shape="rect" id="Node000007" href="$d3/d26/classTwig_1_1Node_1_1Expression_1_1Binary_1_1BitwiseXorBinary.html" title=" " alt="" coords="354,208,476,235"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="215,876,220,743,234,554,247,457,264,368,287,295,301,267,316,245,333,232,356,224,353,228,336,236,320,249,305,269,292,297,269,370,252,458,239,555,225,743,221,877"/>
+<area shape="rect" id="Node000008" href="$dd/df5/classTwig_1_1Node_1_1Expression_1_1Binary_1_1ConcatBinary.html" title=" " alt="" coords="365,259,465,285"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="216,876,222,752,237,578,250,489,267,408,289,342,302,316,316,295,338,280,366,272,363,276,340,285,320,299,306,318,294,344,272,410,255,490,243,579,227,752,221,877"/>
+<area shape="rect" id="Node000009" href="$d8/d5a/classTwig_1_1Node_1_1Expression_1_1Binary_1_1DivBinary.html" title=" " alt="" coords="376,309,454,336"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="216,876,224,761,240,603,253,522,270,449,291,388,316,346,329,336,344,328,378,321,374,325,346,333,332,340,320,350,296,390,275,450,259,523,246,604,229,762,222,877"/>
+<area shape="rect" id="Node000010" href="$dd/d73/classTwig_1_1Node_1_1Expression_1_1Binary_1_1ElvisBinary.html" title=" " alt="" coords="372,360,459,387"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="217,876,226,771,244,627,257,555,273,489,293,434,316,397,341,380,373,373,369,377,344,385,320,401,297,437,278,490,262,556,249,628,231,771,222,877"/>
+<area shape="rect" id="Node000011" href="$d4/d1a/classTwig_1_1Node_1_1Expression_1_1Binary_1_1EndsWithBinary.html" title=" " alt="" coords="358,411,473,437"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="217,876,228,780,247,652,260,588,276,529,295,481,316,447,335,434,359,426,355,430,337,439,320,451,299,483,281,531,266,589,252,653,233,781,223,877"/>
+<area shape="rect" id="Node000012" href="$d3/d75/classTwig_1_1Node_1_1Expression_1_1Binary_1_1EqualBinary.html" title=" " alt="" coords="370,461,461,488"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="218,876,230,790,251,677,279,569,297,527,316,498,341,482,371,475,367,479,343,487,320,502,301,530,284,571,256,678,236,791,224,877"/>
+<area shape="rect" id="Node000013" href="$d8/d5a/classTwig_1_1Node_1_1Expression_1_1Binary_1_1FloorDivBinary.html" title=" " alt="" coords="362,512,469,539"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="214,876,217,809,230,722,243,675,261,629,285,586,316,549,337,535,363,527,359,531,339,539,320,553,289,589,266,631,248,676,235,723,222,810,220,877"/>
+<area shape="rect" id="Node000014" href="$db/d26/classTwig_1_1Node_1_1Expression_1_1Binary_1_1GreaterBinary.html" title=" " alt="" coords="364,563,466,589"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="216,876,222,818,237,744,250,704,267,666,289,631,316,599,338,585,366,578,362,582,341,590,320,603,293,634,272,669,255,706,242,745,227,819,221,877"/>
+<area shape="rect" id="Node000015" href="$da/de1/classTwig_1_1Node_1_1Expression_1_1Binary_1_1GreaterEqualBinary.html" title=" " alt="" coords="348,613,482,640"/>
+<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="218,876,227,827,244,766,273,704,293,675,316,650,349,633,346,638,320,654,297,678,278,706,249,768,232,828,223,877"/>
+<area shape="rect" id="Node000016" href="$d0/d21/classTwig_1_1Node_1_1Expression_1_1Binary_1_1HasEveryBinary.html" title=" " alt="" coords="357,664,473,691"/>
+<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="221,876,233,836,252,789,279,741,316,701,335,689,358,682,355,686,337,694,320,705,283,744,257,791,238,838,226,877"/>
+<area shape="rect" id="Node000017" href="$d5/da6/classTwig_1_1Node_1_1Expression_1_1Binary_1_1HasSomeBinary.html" title=" " alt="" coords="357,715,473,741"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="226,877,260,813,285,780,316,751,335,741,358,734,355,738,338,745,320,755,289,783,265,816,231,879"/>
+<area shape="rect" id="Node000018" href="$d3/d4e/classTwig_1_1Node_1_1Expression_1_1Binary_1_1InBinary.html" title=" " alt="" coords="380,765,450,792"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="234,879,270,839,292,819,317,802,348,788,382,781,378,785,350,793,319,806,295,823,273,842,239,881"/>
+<area shape="rect" id="Node000019" href="$df/dde/classTwig_1_1Node_1_1Expression_1_1Binary_1_1LessBinary.html" title=" " alt="" coords="372,816,458,843"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="253,882,317,852,374,837,370,840,319,857,257,886"/>
+<area shape="rect" id="Node000020" href="$df/d24/classTwig_1_1Node_1_1Expression_1_1Binary_1_1LessEqualBinary.html" title=" " alt="" coords="356,867,475,893"/>
+<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="284,894,357,886,353,889,287,899"/>
+<area shape="rect" id="Node000021" href="$d0/d16/classTwig_1_1Node_1_1Expression_1_1Binary_1_1MatchesBinary.html" title=" " alt="" coords="361,917,469,944"/>
+<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="284,912,363,922,358,925,286,916"/>
+<area shape="rect" id="Node000022" href="$d4/d9e/classTwig_1_1Node_1_1Expression_1_1Binary_1_1ModBinary.html" title=" " alt="" coords="374,968,457,995"/>
+<area shape="poly" id="edge21_Node000002_Node000022" title=" " alt="" coords="254,924,319,954,375,971,371,974,317,958,256,929"/>
+<area shape="rect" id="Node000023" href="$de/df2/classTwig_1_1Node_1_1Expression_1_1Binary_1_1MulBinary.html" title=" " alt="" coords="376,1019,455,1045"/>
+<area shape="poly" id="edge22_Node000002_Node000023" title=" " alt="" coords="236,928,273,968,295,988,319,1004,347,1017,378,1025,373,1028,345,1022,317,1009,292,992,270,972,237,933"/>
+<area shape="rect" id="Node000024" href="$d3/d5b/classTwig_1_1Node_1_1Expression_1_1Binary_1_1NotEqualBinary.html" title=" " alt="" coords="359,1069,471,1096"/>
+<area shape="poly" id="edge23_Node000002_Node000024" title=" " alt="" coords="228,930,265,995,289,1028,320,1055,339,1066,361,1074,356,1076,336,1071,316,1059,285,1031,260,998,229,936"/>
+<area shape="rect" id="Node000025" href="$d7/d49/classTwig_1_1Node_1_1Expression_1_1Binary_1_1NotInBinary.html" title=" " alt="" coords="370,1120,460,1147"/>
+<area shape="poly" id="edge24_Node000002_Node000025" title=" " alt="" coords="224,931,238,972,257,1019,283,1066,320,1106,344,1120,372,1128,367,1131,342,1124,316,1110,279,1069,252,1022,233,974,224,937"/>
+<area shape="rect" id="Node000026" href="$d4/d41/classTwig_1_1Node_1_1Expression_1_1Binary_1_1NotSameAsBinary.html" title=" " alt="" coords="350,1171,480,1197"/>
+<area shape="poly" id="edge25_Node000002_Node000026" title=" " alt="" coords="221,932,232,983,249,1043,278,1104,297,1132,320,1157,334,1167,352,1175,347,1177,332,1171,316,1161,293,1136,273,1107,244,1045,227,984,221,937"/>
+<area shape="rect" id="Node000027" href="$dc/d1d/classTwig_1_1Node_1_1Expression_1_1Binary_1_1NullCoalesceBinary.html" title=" " alt="" coords="347,1221,483,1248"/>
+<area shape="poly" id="edge26_Node000002_Node000027" title=" " alt="" coords="219,932,227,992,242,1066,255,1104,272,1142,293,1177,320,1207,349,1225,344,1227,316,1211,289,1180,267,1144,250,1106,237,1067,222,993,218,937"/>
+<area shape="rect" id="Node000028" href="$d9/d0a/classTwig_1_1Node_1_1Expression_1_1Binary_1_1ObjectDestructuringSetBinary.html" title=" " alt="" coords="318,1272,512,1299"/>
+<area shape="poly" id="edge27_Node000002_Node000028" title=" " alt="" coords="217,932,222,1001,235,1088,248,1134,266,1179,289,1221,320,1258,336,1271,331,1272,316,1262,285,1224,261,1182,243,1136,230,1089,217,1001,217,937"/>
+<area shape="rect" id="Node000029" href="$d2/dcf/classTwig_1_1Node_1_1Expression_1_1Binary_1_1OrBinary.html" title=" " alt="" coords="379,1323,451,1349"/>
+<area shape="poly" id="edge28_Node000002_Node000029" title=" " alt="" coords="221,931,236,1020,256,1133,284,1240,301,1281,320,1309,333,1319,347,1326,381,1334,376,1336,346,1331,330,1323,316,1312,297,1284,279,1241,251,1134,230,1021,221,937"/>
+<area shape="rect" id="Node000030" href="$d4/dd4/classTwig_1_1Node_1_1Expression_1_1Binary_1_1PowerBinary.html" title=" " alt="" coords="368,1373,463,1400"/>
+<area shape="poly" id="edge29_Node000002_Node000030" title=" " alt="" coords="220,931,233,1030,252,1158,266,1222,281,1280,299,1328,320,1359,342,1374,370,1384,365,1385,340,1379,316,1363,295,1330,276,1282,260,1223,247,1159,228,1030,220,937"/>
+<area shape="rect" id="Node000031" href="$d5/d23/classTwig_1_1Node_1_1Expression_1_1Binary_1_1RangeBinary.html" title=" " alt="" coords="367,1424,463,1451"/>
+<area shape="poly" id="edge30_Node000002_Node000031" title=" " alt="" coords="220,931,231,1039,249,1182,262,1255,278,1320,297,1374,320,1410,342,1425,369,1434,364,1436,339,1430,316,1414,293,1376,273,1322,257,1256,244,1183,226,1040,219,937"/>
+<area shape="rect" id="Node000032" href="$d0/d95/classTwig_1_1Node_1_1Expression_1_1Binary_1_1SameAsBinary.html" title=" " alt="" coords="361,1475,469,1501"/>
+<area shape="poly" id="edge31_Node000002_Node000032" title=" " alt="" coords="219,931,229,1049,246,1207,259,1288,275,1361,296,1420,320,1461,339,1474,363,1484,358,1485,336,1479,316,1464,291,1423,270,1362,253,1289,240,1208,224,1049,219,937"/>
+<area shape="rect" id="Node000033" href="$de/d08/classTwig_1_1Node_1_1Expression_1_1Binary_1_1SequenceDestructuringSetBinary.html" title=" " alt="" coords="326,1525,504,1568"/>
+<area shape="poly" id="edge32_Node000002_Node000033" title=" " alt="" coords="219,931,228,1057,244,1230,257,1319,274,1400,295,1466,307,1492,320,1512,333,1525,328,1525,316,1515,302,1495,290,1468,269,1401,252,1320,239,1231,223,1058,218,937"/>
+<area shape="rect" id="Node000034" href="$d4/de5/classTwig_1_1Node_1_1Expression_1_1Binary_1_1SetBinary.html" title=" " alt="" coords="376,1592,454,1619"/>
+<area shape="poly" id="edge33_Node000002_Node000034" title=" " alt="" coords="218,932,225,1071,238,1264,251,1363,268,1454,291,1528,305,1557,320,1578,332,1588,346,1595,378,1604,373,1605,344,1600,329,1593,316,1582,300,1559,286,1530,263,1455,246,1364,233,1265,219,1071,217,937"/>
+<area shape="rect" id="Node000035" href="$d6/d82/classTwig_1_1Node_1_1Expression_1_1Binary_1_1SpaceshipBinary.html" title=" " alt="" coords="356,1643,475,1669"/>
+<area shape="poly" id="edge34_Node000002_Node000035" title=" " alt="" coords="218,932,223,1079,235,1288,248,1396,265,1494,289,1574,304,1605,320,1629,336,1642,358,1651,353,1652,334,1646,316,1632,299,1608,284,1576,260,1495,242,1396,230,1289,217,1080,217,937"/>
+<area shape="rect" id="Node000036" href="$d0/d4e/classTwig_1_1Node_1_1Expression_1_1Binary_1_1StartsWithBinary.html" title=" " alt="" coords="355,1693,475,1720"/>
+<area shape="poly" id="edge35_Node000002_Node000036" title=" " alt="" coords="218,932,221,1088,232,1312,244,1428,262,1534,287,1621,303,1654,320,1680,336,1692,357,1702,352,1702,333,1697,316,1683,298,1657,282,1623,257,1535,239,1429,227,1313,216,1088,217,937"/>
+<area shape="rect" id="Node000037" href="$de/d25/classTwig_1_1Node_1_1Expression_1_1Binary_1_1SubBinary.html" title=" " alt="" coords="374,1744,456,1771"/>
+<area shape="poly" id="edge36_Node000002_Node000037" title=" " alt="" coords="220,931,233,1108,254,1362,268,1489,284,1600,301,1685,311,1713,320,1730,331,1740,345,1747,377,1757,371,1757,343,1752,328,1744,316,1734,306,1715,296,1686,278,1601,263,1489,249,1362,228,1109,219,937"/>
+<area shape="rect" id="Node000038" href="$da/d44/classTwig_1_1Node_1_1Expression_1_1Binary_1_1XorBinary.html" title=" " alt="" coords="376,1795,454,1821"/>
+<area shape="poly" id="edge37_Node000002_Node000038" title=" " alt="" coords="220,932,232,1119,253,1388,266,1523,282,1642,300,1733,310,1763,320,1781,332,1791,346,1798,378,1808,373,1808,344,1803,329,1795,316,1784,305,1765,295,1734,277,1643,261,1524,247,1388,227,1119,219,937"/>
+</map>

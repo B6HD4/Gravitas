@@ -1,0 +1,13 @@
+<map id="AbstractTwigCallable" name="AbstractTwigCallable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="84,155,228,181"/>
+<area shape="rect" id="Node000004" href="$de/d09/classTwig_1_1TwigFilter.html" title=" " alt="" coords="5,229,83,256"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="126,191,65,231,62,226,122,188"/>
+<area shape="rect" id="Node000005" href="$da/d58/classTwig_1_1TwigFunction.html" title=" " alt="" coords="107,229,205,256"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,195,158,230,154,228,154,199"/>
+<area shape="rect" id="Node000006" href="$d1/d1e/classTwig_1_1TwigTest.html" title=" " alt="" coords="229,229,302,256"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="189,188,249,229,243,229,187,193"/>
+<area shape="rect" id="Node000002" href="$d5/d04/interfaceTwig_1_1TwigCallableInterface.html" title=" " alt="" coords="83,80,229,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,120,158,155,154,153,155,125"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="116,5,196,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="157,45,159,80,153,79,155,50"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="ReturnArrayInterface" name="ReturnArrayInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="66,80,208,107"/>
+<area shape="rect" id="Node000003" href="$de/d36/classTwig_1_1Node_1_1Expression_1_1ArrayExpression.html" title=" " alt="" coords="13,155,130,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="114,120,85,156,81,153,117,116"/>
+<area shape="rect" id="Node000005" href="$d5/d23/classTwig_1_1Node_1_1Expression_1_1Binary_1_1RangeBinary.html" title=" " alt="" coords="154,155,250,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="159,116,194,154,188,154,158,121"/>
+<area shape="rect" id="Node000002" href="$d1/d97/interfaceTwig_1_1Node_1_1Expression_1_1ReturnPrimitiveTypeInterface.html" title=" " alt="" coords="42,5,232,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,45,139,80,134,79,136,50"/>
+<area shape="rect" id="Node000004" href="$d4/dd4/classTwig_1_1Node_1_1Expression_1_1VariadicExpression.html" title=" " alt="" coords="5,229,138,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="73,195,74,230,69,228,70,199"/>
+</map>

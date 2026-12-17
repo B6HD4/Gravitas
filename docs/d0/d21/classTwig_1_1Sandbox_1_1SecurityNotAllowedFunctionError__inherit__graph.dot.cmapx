@@ -1,0 +1,9 @@
+<map id="SecurityNotAllowedFunctionError" name="SecurityNotAllowedFunctionError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,229,192,272"/>
+<area shape="rect" id="Node000002" href="$d5/d5e/classTwig_1_1Sandbox_1_1SecurityError.html" title=" " alt="" coords="50,155,147,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,195,101,230,96,228,97,199"/>
+<area shape="rect" id="Node000003" href="$d1/d66/classTwig_1_1Error_1_1Error.html" title=" " alt="" coords="74,80,123,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,120,101,155,96,154,97,125"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="59,5,138,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,45,101,80,96,79,98,50"/>
+</map>

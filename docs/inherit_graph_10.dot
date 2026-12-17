@@ -1,0 +1,21 @@
+digraph "Graphe hiérarchique des classes"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node0 [id="Node000000",label="CacheInterface",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$db/d98/interfaceTwig_1_1Cache_1_1CacheInterface.html",tooltip=" "];
+  Node0 -> Node1 [id="edge217_Node000000_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 [id="Node000001",label="ChainCache",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$df/d73/classTwig_1_1Cache_1_1ChainCache.html",tooltip=" "];
+  Node0 -> Node3 [id="edge218_Node000000_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="FilesystemCache",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d7/d2b/classTwig_1_1Cache_1_1FilesystemCache.html",tooltip=" "];
+  Node3 -> Node4 [id="edge219_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="ReadOnlyFilesystemCache",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d8/d25/classTwig_1_1Cache_1_1ReadOnlyFilesystemCache.html",tooltip=" "];
+  Node0 -> Node5 [id="edge220_Node000000_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="NullCache",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$da/dee/classTwig_1_1Cache_1_1NullCache.html",tooltip=" "];
+  Node2 [id="Node000002",label="RemovableCacheInterface",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$db/de4/interfaceTwig_1_1Cache_1_1RemovableCacheInterface.html",tooltip=" "];
+  Node2 -> Node1 [id="edge221_Node000002_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 -> Node3 [id="edge222_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 -> Node5 [id="edge223_Node000002_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

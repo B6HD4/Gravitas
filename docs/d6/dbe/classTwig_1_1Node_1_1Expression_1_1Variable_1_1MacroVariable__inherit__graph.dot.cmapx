@@ -1,0 +1,16 @@
+<map id="MacroVariable" name="MacroVariable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="30,304,134,331"/>
+<area shape="rect" id="Node000007" href="$d4/d65/classTwig_1_1Node_1_1Expression_1_1Variable_1_1TemplateVariable.html" title=" " alt="" coords="22,379,142,405"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="84,345,85,379,79,377,80,348"/>
+<area shape="rect" id="Node000002" href="$dc/d08/classTwig_1_1Node_1_1Expression_1_1TempNameExpression.html" title=" " alt="" coords="5,229,159,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,269,85,304,79,303,81,274"/>
+<area shape="rect" id="Node000003" href="$dc/d87/classTwig_1_1Node_1_1Expression_1_1AbstractExpression.html" title=" " alt="" coords="14,155,150,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="83,195,85,229,79,229,81,200"/>
+<area shape="rect" id="Node000004" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="56,80,108,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="82,120,85,155,79,154,82,125"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="21,5,143,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="73,45,78,80,72,79,73,50"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="91,45,92,80,86,79,90,50"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="167,5,248,32"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="171,42,106,81,102,77,174,38"/>
+</map>

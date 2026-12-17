@@ -1,0 +1,45 @@
+<map id="TokenParserInterface" name="TokenParserInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,461,151,488"/>
+<area shape="rect" id="Node000002" href="$da/d09/classTwig_1_1TokenParser_1_1AbstractTokenParser.html" title=" " alt="" coords="199,461,342,488"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,472,201,473,196,476,168,477"/>
+<area shape="rect" id="Node000003" href="$de/d39/classTwig_1_1TokenParser_1_1ApplyTokenParser.html" title=" " alt="" coords="409,5,536,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="268,445,271,367,286,259,301,201,322,144,351,90,388,42,410,29,407,33,392,46,355,93,327,146,306,202,291,260,276,367,273,446"/>
+<area shape="rect" id="Node000004" href="$dd/dbc/classTwig_1_1TokenParser_1_1AutoEscapeTokenParser.html" title=" " alt="" coords="390,56,555,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="269,445,275,375,292,281,307,230,328,181,354,134,388,93,408,81,404,85,392,97,359,137,332,183,312,232,297,282,280,376,275,447"/>
+<area shape="rect" id="Node000005" href="$dd/d7e/classTwig_1_1TokenParser_1_1BlockTokenParser.html" title=" " alt="" coords="409,107,536,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="271,445,279,383,299,302,314,259,333,217,358,178,388,143,410,131,407,135,392,147,362,181,338,220,319,261,304,304,285,384,276,446"/>
+<area shape="rect" id="Node000006" href="$d8/db1/classTwig_1_1TokenParser_1_1DeprecatedTokenParser.html" title=" " alt="" coords="392,157,553,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="273,445,284,392,306,325,339,255,362,222,388,194,409,183,405,187,392,198,366,226,344,257,311,327,290,393,278,447"/>
+<area shape="rect" id="Node000007" href="$d5/db9/classTwig_1_1TokenParser_1_1DoTokenParser.html" title=" " alt="" coords="417,208,528,235"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="276,445,290,401,313,347,345,292,365,267,388,245,419,230,415,234,392,249,369,270,350,295,318,350,295,403,281,447"/>
+<area shape="rect" id="Node000008" href="$d9/d68/classTwig_1_1TokenParser_1_1ExtendsTokenParser.html" title=" " alt="" coords="402,259,544,285"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="281,446,297,412,321,371,351,330,388,295,412,284,409,288,392,299,355,334,325,374,302,414,285,448"/>
+<area shape="rect" id="Node000009" href="$d1/dd6/classTwig_1_1TokenParser_1_1FlushTokenParser.html" title=" " alt="" coords="410,309,536,336"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="287,447,330,396,358,369,389,346,415,335,411,338,391,350,361,373,334,400,292,450"/>
+<area shape="rect" id="Node000010" href="$d6/da3/classTwig_1_1TokenParser_1_1ForTokenParser.html" title=" " alt="" coords="416,360,529,387"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="300,450,341,422,389,396,421,386,417,389,391,401,344,427,304,454"/>
+<area shape="rect" id="Node000011" href="$d0/d7f/classTwig_1_1TokenParser_1_1FromTokenParser.html" title=" " alt="" coords="410,411,535,437"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="340,455,419,436,414,440,343,459"/>
+<area shape="rect" id="Node000012" href="$d3/d1b/classTwig_1_1TokenParser_1_1GuardTokenParser.html" title=" " alt="" coords="408,461,537,488"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="357,472,410,473,406,476,359,477"/>
+<area shape="rect" id="Node000013" href="$dc/da7/classTwig_1_1TokenParser_1_1IfTokenParser.html" title=" " alt="" coords="422,512,524,539"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="341,490,423,511,418,514,342,495"/>
+<area shape="rect" id="Node000014" href="$df/d8c/classTwig_1_1TokenParser_1_1ImportTokenParser.html" title=" " alt="" coords="407,563,538,589"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="302,495,344,522,391,548,422,561,417,563,389,553,341,527,302,500"/>
+<area shape="rect" id="Node000015" href="$da/ddd/classTwig_1_1TokenParser_1_1IncludeTokenParser.html" title=" " alt="" coords="404,613,541,640"/>
+<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="290,498,334,550,361,576,391,599,416,612,411,613,389,604,358,580,330,553,289,503"/>
+<area shape="rect" id="Node000017" href="$d2/d86/classTwig_1_1TokenParser_1_1MacroTokenParser.html" title=" " alt="" coords="408,664,538,691"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="283,500,302,535,325,575,355,616,392,650,413,663,408,664,388,654,351,619,321,578,297,538,283,505"/>
+<area shape="rect" id="Node000018" href="$d6/d8f/classTwig_1_1TokenParser_1_1SandboxTokenParser.html" title=" " alt="" coords="400,715,545,741"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="279,500,295,546,318,600,350,654,369,679,392,701,411,714,406,714,388,705,365,682,345,657,313,602,290,548,278,506"/>
+<area shape="rect" id="Node000019" href="$d4/d9a/classTwig_1_1TokenParser_1_1SetTokenParser.html" title=" " alt="" coords="416,765,530,792"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="276,501,290,556,311,623,344,692,366,724,392,751,418,768,412,768,388,755,362,727,339,695,306,625,284,557,275,506"/>
+<area shape="rect" id="Node000020" href="$dd/d81/classTwig_1_1TokenParser_1_1TypesTokenParser.html" title=" " alt="" coords="408,816,537,843"/>
+<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="274,501,285,565,304,646,319,688,338,729,362,768,392,802,410,816,405,816,388,806,358,771,333,732,314,690,299,647,279,566,273,506"/>
+<area shape="rect" id="Node000021" href="$d2/d50/classTwig_1_1TokenParser_1_1UseTokenParser.html" title=" " alt="" coords="414,867,532,893"/>
+<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="273,501,280,573,297,667,312,717,332,766,359,812,392,853,416,870,411,869,388,857,354,815,328,769,307,719,292,669,275,574,271,506"/>
+<area shape="rect" id="Node000022" href="$d0/d63/classTwig_1_1TokenParser_1_1WithTokenParser.html" title=" " alt="" coords="412,917,533,944"/>
+<area shape="poly" id="edge21_Node000002_Node000022" title=" " alt="" coords="272,501,276,582,291,689,306,747,327,804,355,857,392,903,414,920,409,919,388,907,351,860,322,806,301,748,286,690,271,582,270,506"/>
+<area shape="rect" id="Node000016" href="$d3/d8f/classTwig_1_1TokenParser_1_1EmbedTokenParser.html" title=" " alt="" coords="603,613,739,640"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="556,624,605,626,600,627,557,629"/>
+</map>
