@@ -1,0 +1,12 @@
+<map id="ConfigNode" name="ConfigNode">
+<area shape="rect" id="Node000001" title=" " alt="" coords="37,155,128,181"/>
+<area shape="rect" id="Node000005" href="$d0/d89/classTwig_1_1Node_1_1MacroDeclarationNode.html" title=" " alt="" coords="5,229,160,256"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="84,195,85,230,80,228,81,199"/>
+<area shape="rect" id="Node000002" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="56,80,109,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,120,85,155,80,154,81,125"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="22,5,143,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="74,45,78,80,73,79,73,50"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="92,45,92,80,87,79,91,50"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="168,5,248,32"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="172,42,106,81,103,77,175,38"/>
+</map>

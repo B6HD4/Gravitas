@@ -1,0 +1,24 @@
+<map id="AbstractUnary" name="AbstractUnary">
+<area shape="rect" id="Node000001" title=" " alt="" coords="198,229,304,256"/>
+<area shape="rect" id="Node000007" href="$d5/dec/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NegUnary.html" title=" " alt="" coords="5,304,86,331"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="201,264,82,306,81,301,200,259"/>
+<area shape="rect" id="Node000008" href="$d1/de0/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NotUnary.html" title=" " alt="" coords="110,304,187,331"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="223,265,167,306,165,301,218,266"/>
+<area shape="rect" id="Node000009" href="$dc/d9a/classTwig_1_1Node_1_1Expression_1_1Unary_1_1PosUnary.html" title=" " alt="" coords="211,304,290,331"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="253,270,253,305,249,302,249,274"/>
+<area shape="rect" id="Node000010" href="$d2/ddc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1SpreadUnary.html" title=" " alt="" coords="314,304,412,331"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="284,262,346,304,341,303,282,267"/>
+<area shape="rect" id="Node000011" href="$df/dcc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1StringCastUnary.html" title=" " alt="" coords="436,304,554,331"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="308,258,455,303,449,304,307,263"/>
+<area shape="rect" id="Node000002" href="$dc/d87/classTwig_1_1Node_1_1Expression_1_1AbstractExpression.html" title=" " alt="" coords="111,155,246,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,190,241,229,236,229,201,195"/>
+<area shape="rect" id="Node000003" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="153,80,205,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="180,120,181,155,176,153,178,125"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="118,5,240,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="171,45,174,80,169,79,169,50"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="189,45,188,80,183,79,187,50"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="264,5,344,32"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="268,42,202,81,199,77,271,38"/>
+<area shape="rect" id="Node000006" href="$de/d65/interfaceTwig_1_1Node_1_1Expression_1_1Unary_1_1UnaryInterface.html" title=" " alt="" coords="270,155,378,181"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="303,191,265,231,262,227,298,194"/>
+</map>

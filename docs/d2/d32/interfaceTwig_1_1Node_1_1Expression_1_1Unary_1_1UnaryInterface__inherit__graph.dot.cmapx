@@ -1,0 +1,15 @@
+<map id="UnaryInterface" name="UnaryInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="197,5,304,32"/>
+<area shape="rect" id="Node000002" href="$df/df8/classTwig_1_1Node_1_1Expression_1_1Unary_1_1AbstractUnary.html" title=" " alt="" coords="198,80,304,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="252,46,253,81,248,78,249,50"/>
+<area shape="rect" id="Node000003" href="$d5/dec/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NegUnary.html" title=" " alt="" coords="5,155,86,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="201,115,82,157,81,152,200,110"/>
+<area shape="rect" id="Node000004" href="$d1/de0/classTwig_1_1Node_1_1Expression_1_1Unary_1_1NotUnary.html" title=" " alt="" coords="110,155,187,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="223,115,167,156,165,152,218,117"/>
+<area shape="rect" id="Node000005" href="$dc/d9a/classTwig_1_1Node_1_1Expression_1_1Unary_1_1PosUnary.html" title=" " alt="" coords="211,155,290,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="253,121,253,156,249,153,249,124"/>
+<area shape="rect" id="Node000006" href="$d2/ddc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1SpreadUnary.html" title=" " alt="" coords="314,155,412,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="284,113,346,154,341,154,282,118"/>
+<area shape="rect" id="Node000007" href="$df/dcc/classTwig_1_1Node_1_1Expression_1_1Unary_1_1StringCastUnary.html" title=" " alt="" coords="436,155,554,181"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="308,109,455,154,449,154,307,114"/>
+</map>

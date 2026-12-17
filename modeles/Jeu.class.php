@@ -1,56 +1,78 @@
 <?php
 
-namespace modeles;
 /**
- *
+ * 
  */
 class Jeu
 {
         /**
          * @var string|null
          */
-        private string|null $id = null;
+        private string|null $idJeu;
         /**
          * @var string|null
          */
-        private string|null $nom = null;
+        private string|null $nom;
         /**
          * @var string|null
          */
-        private string|null $description = null;
+        private string|null $description;
         /**
          * @var string|null
          */
-        private string|null $lien = null;
+        private string|null $lien;
+        /**
+         * @var string|null
+         */
+        private string|null $idThematique;
 
         /**
-         * @param string|null $id
+         * @param string|null $idJeu
          * @param string|null $nom
          * @param string|null $description
          * @param string|null $lien
+         * @param string|null $idThematique
          */
-        public function __construct(?string $id, ?string $nom, ?string $description, ?string $lien)
+        public function __construct(?string $idJeu, ?string $nom, ?string $description, ?string $lien, ?string $idThematique)
         {
-                $this->id = $id;
+                $this->idJeu = $idJeu;
                 $this->nom = $nom;
                 $this->description = $description;
                 $this->lien = $lien;
+                $this->idThematique = $idThematique;
         }
 
         /**
          * @return string|null
          */
-        public function getId(): ?string
+        public function getIdThematique(): ?string
         {
-                return $this->id;
+                return $this->idThematique;
         }
 
         /**
-         * @param string|null $id
+         * @param string|null $idThematique
          */
-        public function setId(?string $id): void
+        public function setIdThematique(?string $idThematique): void
         {
-                $this->id = $id;
+                $this->idThematique = $idThematique;
+        }
+
+
+        /**
+         * @return string|null
+         */
+        public function getIdJeu(): ?string
+        {
+                return $this->idJeu;
+        }
+
+        /**
+         * @param string|null $idJeu
+         */
+        public function setIdJeu(?string $idJeu): void
+        {
+                $this->idJeu = $idJeu;
         }
 
         /**

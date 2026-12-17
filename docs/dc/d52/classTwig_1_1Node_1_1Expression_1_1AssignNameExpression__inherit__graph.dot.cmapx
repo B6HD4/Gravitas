@@ -1,0 +1,20 @@
+<map id="AssignNameExpression" name="AssignNameExpression">
+<area shape="rect" id="Node000001" title=" " alt="" coords="84,379,246,405"/>
+<area shape="rect" id="Node000009" href="$d6/d18/classTwig_1_1Node_1_1Expression_1_1Variable_1_1AssignContextVariable.html" title=" " alt="" coords="88,453,242,480"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="167,419,167,454,163,452,163,423"/>
+<area shape="rect" id="Node000002" href="$d5/d48/classTwig_1_1Node_1_1Expression_1_1Variable_1_1ContextVariable.html" title=" " alt="" coords="108,304,222,331"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,344,167,379,163,377,164,349"/>
+<area shape="rect" id="Node000003" href="$d6/d80/classTwig_1_1Node_1_1Expression_1_1NameExpression.html" title=" " alt="" coords="104,229,226,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="166,269,168,304,162,303,164,274"/>
+<area shape="rect" id="Node000004" href="$dc/d87/classTwig_1_1Node_1_1Expression_1_1AbstractExpression.html" title=" " alt="" coords="5,155,141,181"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,188,152,228,147,230,101,194"/>
+<area shape="rect" id="Node000005" href="$da/d3e/classTwig_1_1Node_1_1Node.html" title=" " alt="" coords="47,80,99,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="73,120,76,154,70,154,73,125"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="12,5,134,32"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="64,45,69,80,63,80,64,50"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="82,45,83,80,77,79,81,50"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="158,5,238,32"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="162,42,97,81,93,78,165,38"/>
+<area shape="rect" id="Node000008" href="$df/def/interfaceTwig_1_1Node_1_1Expression_1_1SupportDefinedTestInterface.html" title=" " alt="" coords="165,155,352,181"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="228,193,183,231,179,227,232,189"/>
+</map>

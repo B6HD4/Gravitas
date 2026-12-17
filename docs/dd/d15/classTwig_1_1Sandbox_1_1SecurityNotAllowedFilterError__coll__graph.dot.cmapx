@@ -1,0 +1,9 @@
+<map id="SecurityNotAllowedFilterError" name="SecurityNotAllowedFilterError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,229,171,272"/>
+<area shape="rect" id="Node000002" href="$d5/d5e/classTwig_1_1Sandbox_1_1SecurityError.html" title=" " alt="" coords="39,155,137,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,195,91,230,85,228,86,199"/>
+<area shape="rect" id="Node000003" href="$d1/d66/classTwig_1_1Error_1_1Error.html" title=" " alt="" coords="63,80,113,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,120,91,155,85,154,87,125"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="48,5,128,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,45,91,80,85,79,87,50"/>
+</map>
