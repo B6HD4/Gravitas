@@ -4,7 +4,7 @@
 
 <body>
     <div class="container mt-5">
-        <h2 class="mb-4">Inscription à la Newsletter</h2>
+        <h1 class="mb-4">Inscription à la Newsletter</h1>
         <form action="inscription_newsletter.php" method="post" novalidate>
 
             <div class="mb-3">  
@@ -18,5 +18,21 @@
 
 </body>
 
+<script>
+    const form = document.querySelector('form');
+    function validateEmail(email) {
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return emailPattern.test(email);
+    }
+
+    form.addEventListener('submit', function(event) {
+    const email = document.querySelector('#email').value;
+
+    if (!validateEmail(email)) {
+        event.preventDefault();
+        alert('Please enter a valid email address.');
+    }
+}); 
+</script>
 
 {% endblock %}
