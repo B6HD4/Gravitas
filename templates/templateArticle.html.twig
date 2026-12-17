@@ -389,6 +389,23 @@
                                         tagName: 'p',
                                         classes: ['quiz-feedback'],
                                         attributes: { 'aria-live': 'polite' }
+                                    },
+                                    {
+                                        tagName: 'button',
+                                        name: 'Bouton Voir mon résultat',
+                                        classes: ['quiz-result-button', 'btn', 'btn-success'],
+                                        attributes: {
+                                            type: 'button'
+                                        },
+                                        components: 'Voir mon résultat'
+                                    },
+                                    {
+                                        tagName: 'p',
+                                        name: 'Résultat du quiz',
+                                        classes: ['quiz-total-result'],
+                                        attributes: {
+                                            'aria-live': 'polite'
+                                        }
                                     }
                                 ]
                             }
@@ -440,7 +457,7 @@
             canvas: {
                 styles: [
                     '../node_modules/bootstrap/dist/css/bootstrap.css',
-                    '../src/style.css'
+                    '../css/style.css'
                 ]
             },
 
