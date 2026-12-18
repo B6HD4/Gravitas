@@ -10,6 +10,8 @@ require_once 'controllers/controller_factory.class.php';
 require_once 'controllers/controller_accueil.class.php';
 require_once 'controllers/controller_newsletter.class.php';
 require_once 'controllers/controller_thematique.class.php';
+require_once 'controllers/controller_connexion.class.php';
+require_once 'controllers/controller_inscription.class.php';
 
 
 //Ajout des modèles

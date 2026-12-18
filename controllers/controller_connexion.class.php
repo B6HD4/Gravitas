@@ -6,26 +6,33 @@
  */
 class ControllerConnexion extends Controller
 {
-    private const TEMPLATE = 'connexion.html.twig';
-    private const ACCUEIL  = 'controleur.php'; // page affichée après connexion (à adapter)
-    private const WARNING  = 'Identifiant ou mot de passe incorrect.';
-
+    public function __construct(\Twig\Environment $twig, \Twig\Loader\FilesystemLoader $loader)
+    {
+        parent::__construct($twig, $loader);
+    }
     /** Affiche le formulaire de connexion. */
-    public function afficher(): string
+    public function afficher()
     {
         if (isset($_SESSION['utilisateur'])) {
             $this->rediriger(self::ACCUEIL);
         }
-        return $this->afficherFormulaire();
+        $template = $this->getTwig()->load('pageConnexion.html.twig');
+        echo $template->render(array(
+            'titre' => 'Connexion',
+
+        ));
     }
 
     /** Traite le formulaire de connexion (POST). */
-    public function connecter(): string
+    public function connecter()
     {
         $post = $this->getPost();
-        if ($_SERVER['REQUEST_METHOD'] !== 'POST' || $post === null) {
-            return $this->afficherFormulaire();
+
+        if ($post === null) {
+            $this->afficher();
+            return;
         }
+        
 
         $identifiant = trim($this->lireChamp($post, 'identifiant'));
         $password    = $this->lireChamp($post, 'password');
@@ -89,16 +96,6 @@ class ControllerConnexion extends Controller
     }
 
     // ------------------------------------------------------------------
-
-    private function afficherFormulaire(array $errors = [], string $identifiant = '', ?string $warning = null, int $status = 200): string
-    {
-        http_response_code($status);
-        return $this->getTwig()->render(self::TEMPLATE, [
-            'errors'      => $errors,
-            'identifiant' => $identifiant,
-            'warning'     => $warning,
-        ]);
-    }
 
     private function rediriger(string $url): never
     {

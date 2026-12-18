@@ -6,12 +6,15 @@
  */
 class ControllerInscription extends Controller
 {
-    private const TEMPLATE = 'pageInscription.html.twig';
-
+    
     /** Affiche le formulaire d'inscription. */
-    public function afficher(): string
+    public function afficher()
     {
-        return $this->afficherFormulaire();
+        $template = $this->getTwig()->load('pageInscription.html.twig');
+        echo $template->render(array(
+            'titre' => 'Formulaire Newsletter',
+
+        ));
     }
 
     /** Traite le formulaire d'inscription (POST). */
@@ -67,16 +70,6 @@ class ControllerInscription extends Controller
     }
 
     // ------------------------------------------------------------------
-
-    private function afficherFormulaire(array $errors = [], array $old = [], int $status = 200, bool $succes = false): string
-    {
-        http_response_code($status);
-        return $this->getTwig()->render(self::TEMPLATE, [
-            'errors' => $errors,
-            'old'    => $old,
-            'succes' => $succes,
-        ]);
-    }
 
     /** @return array<string,string> erreurs indexées par nom de champ */
     private function valider(string $pseudo, string $email, string $password): array
