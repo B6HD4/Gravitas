@@ -12,27 +12,26 @@
                 <input type="email" class="form-control" id="email" name="email" placeholder="identifiant@domaine.com" required>
             </div>
 
-            <button type="submit" class="btn btn-primary">S'inscrire</button>
+            <button type="submit" class="btn btn-primary" href="inscription_newsletter.php" onclick="return validateEmail();">S'inscrire</button>
         </form>
     </div>
 
 </body>
 
-<script>
-    const form = document.querySelector('form');
-    function validateEmail(email) {
-        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        return emailPattern.test(email);
-    }
 
-    form.addEventListener('submit', function(event) {
-    const email = document.querySelector('#email').value;
+    <script>
+        function validateEmail() {
+            const email = document.querySelector('#email').value;
 
-    if (!validateEmail(email)) {
-        event.preventDefault();
-        alert('Please enter a valid email address.');
-    }
-}); 
-</script>
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                alert('Veuillez saisir une adresse email valide.');
+                return false;
+            }
+            alert('Adresse email valide !');
+            return false;
+        }
+    </script>
 
 {% endblock %}
