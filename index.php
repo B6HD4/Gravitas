@@ -10,7 +10,7 @@ try {
         // Page d'accueil
         if (($controllerName == '') && ($methode == '')) {
                 $controllerName = 'Accueil';
-                $methode = 'afficher()';
+                $methode = 'afficher';
         }
 
         if ($controllerName == '') {
@@ -27,4 +27,3 @@ try {
 } catch (Exception $e) {
         die("Error : {$e->getMessage()}");
 }
-?>
