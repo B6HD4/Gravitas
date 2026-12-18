@@ -9,7 +9,7 @@ try {
 
         // Page d'accueil
         if (($controllerName == '') && ($methode == '')) {
-                $controllerName = ' controller_accueil.class.php';
+                $controllerName = 'Accueil';
                 $methode = 'afficher()';
         }
 
@@ -27,3 +27,4 @@ try {
 } catch (Exception $e) {
         die("Error : {$e->getMessage()}");
 }
+?>

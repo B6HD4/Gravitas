@@ -83,4 +83,14 @@ class ArticleDao{
         }
         return $articles;
     }
+    public function findArticleDuJour(): ?Article
+    {
+        // Même article toute la journée, différent le lendemain
+        $sql = "SELECT * FROM ARTICLE ORDER BY RAND(TO_DAYS(CURDATE())) LIMIT 1";
+        $pdoStatement = $this->pdo->query($sql);
+        $pdoStatement->setFetchMode(PDO::FETCH_CLASS | PDO::FETCH_PROPS_LATE, 'Article');
+        $article = $pdoStatement->fetch();
+        return $article ?: null;
+    }
+    //Faire la doc
 }

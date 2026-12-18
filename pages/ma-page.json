@@ -1,7 +1,23 @@
 {
     "dataSources": [],
     "assets": [],
-    "styles": [],
+    "styles": [
+        {
+            "selectors": [
+                "#ic2g8"
+            ],
+            "style": {
+                "display": "block",
+                "width": "auto",
+                "height": "auto",
+                "padding": "20px",
+                "border": "1px solid #cccccc",
+                "border-radius": "8px",
+                "background-color": "#ffffff",
+                "box-sizing": "border-box"
+            }
+        }
+    ],
     "pages": [
         {
             "frames": [
@@ -99,13 +115,10 @@
                                             {
                                                 "tagName": "p",
                                                 "type": "text",
-                                                "attributes": {
-                                                    "id": "ie0ed"
-                                                },
                                                 "components": [
                                                     {
                                                         "type": "textnode",
-                                                        "content": "Contenu de l'article :"
+                                                        "content": "\n                    Contenu de l'article :"
                                                     },
                                                     {
                                                         "tagName": "br",
@@ -117,7 +130,7 @@
                                                     },
                                                     {
                                                         "type": "textnode",
-                                                        "content": " \n                        « Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, \n                        ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, \n                        enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. \n                        Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. \n                        Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. \n                        Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.\n                        Ut velit mauris, egestas sed, gravida nec, ornare ut, mi. \n                        Aenean ut orci vel massa suscipit pulvinar. Nulla sollicitudin. Fusce varius, ligula non tempus aliquam, nunc turpis ullamcorper nibh, \n                        in tempus sapien eros vitae ligula. Pellentesque rhoncus nunc et augue. Integer id felis. Curabitur aliquet pellentesque diam. Integer quis metus vitae elit lobortis egestas. \n                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Morbi vel erat non mauris convallis vehicula. Nulla et sapien. Integer tortor tellus, aliquam faucibus, convallis id,\n                        congue eu, quam. Mauris ullamcorper felis vitae erat. Proin feugiat, augue non elementum posuere, metus purus iaculis lectus, et tristique ligula justo vitae magna.\n\n                        Aliquam convallis sollicitudin purus. Praesent aliquam, enim at fermentum mollis, ligula massa adipiscing nisl, ac euismod nibh nisl eu lectus. \n                        Fusce vulputate sem at sapien. Vivamus leo. Aliquam euismod libero eu enim. Nulla nec felis sed leo placerat imperdiet. Aenean suscipit nulla in justo. \n                        Suspendisse cursus rutrum augue. Nulla tincidunt tincidunt mi. Curabitur iaculis, lorem vel rhoncus faucibus, felis magna fermentum augue, \n                        et ultricies lacus lorem varius purus. Curabitur eu amet. » \n                    "
+                                                        "content": "\n                    « Lorem ipsum dolor sit amet, consectetur adipiscing elit.\n                    Sed non risus. Suspendisse lectus tortor, dignissim sit amet,\n                    adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam.\n                    Maecenas ligula massa, varius a, semper congue, euismod non, mi.\n                    Proin porttitor, orci nec nonummy molestie, enim est eleifend mi,\n                    non fermentum diam nisl sit amet erat. Duis semper.\n                    Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim.\n                    Pellentesque congue. »\n                "
                                                     }
                                                 ]
                                             }
@@ -146,9 +159,449 @@
                                                 "components": [
                                                     {
                                                         "type": "textnode",
-                                                        "content": "Cliquez ici pour accéder au jeu"
+                                                        "content": "\n                    Cliquez ici pour accéder au jeu\n                "
                                                     }
                                                 ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "quiz",
+                                "style": "",
+                                "classes": [
+                                    "quiz-container"
+                                ],
+                                "attributes": {
+                                    "id": "ic2g8"
+                                },
+                                "components": [
+                                    {
+                                        "type": "quiz-item",
+                                        "classes": [
+                                            "quiz-item"
+                                        ],
+                                        "attributes": {
+                                            "data-correct-values": "[]"
+                                        },
+                                        "components": [
+                                            {
+                                                "type": "quiz-question",
+                                                "classes": [
+                                                    "quiz-question"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Quelle est votre question ?"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "quiz-answers",
+                                                "classes": [
+                                                    "quiz-answers"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "aze",
+                                                            "data-correct": "true"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "aze"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "reponse-1",
+                                                            "data-correct": "false"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "reponse-1"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Ma réponse"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "button",
+                                                "name": "Bouton Valider",
+                                                "classes": [
+                                                    "quiz-submit",
+                                                    "btn",
+                                                    "btn-primary"
+                                                ],
+                                                "attributes": {
+                                                    "type": "button"
+                                                },
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Valider"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "p",
+                                                "name": "Résultat",
+                                                "classes": [
+                                                    "quiz-feedback"
+                                                ],
+                                                "attributes": {
+                                                    "aria-live": "polite"
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "quiz-item",
+                                        "classes": [
+                                            "quiz-item"
+                                        ],
+                                        "attributes": {
+                                            "data-correct-values": "[]"
+                                        },
+                                        "components": [
+                                            {
+                                                "type": "quiz-question",
+                                                "classes": [
+                                                    "quiz-question"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Quelle est votre question ?"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "quiz-answers",
+                                                "classes": [
+                                                    "quiz-answers"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "reponse-1",
+                                                            "data-correct": "false"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "reponse-1"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Ma réponse"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "reponse-1aze",
+                                                            "data-correct": "true"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "reponse-1aze"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Ma répoanse"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "button",
+                                                "name": "Bouton Valider",
+                                                "classes": [
+                                                    "quiz-submit",
+                                                    "btn",
+                                                    "btn-primary"
+                                                ],
+                                                "attributes": {
+                                                    "type": "button"
+                                                },
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Valider"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "p",
+                                                "name": "Résultat",
+                                                "classes": [
+                                                    "quiz-feedback"
+                                                ],
+                                                "attributes": {
+                                                    "aria-live": "polite"
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "quiz-item",
+                                        "classes": [
+                                            "quiz-item"
+                                        ],
+                                        "attributes": {
+                                            "data-correct-values": "[]"
+                                        },
+                                        "components": [
+                                            {
+                                                "type": "quiz-question",
+                                                "classes": [
+                                                    "quiz-question"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Quelle est la capitale de la France ?"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "quiz-answers",
+                                                "classes": [
+                                                    "quiz-answers"
+                                                ],
+                                                "components": [
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "lyon",
+                                                            "data-correct": "false"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "lyon"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Lyon"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "paris",
+                                                            "data-correct": "true"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "paris"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Paris"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "type": "quiz-answer",
+                                                        "classes": [
+                                                            "quiz-answer"
+                                                        ],
+                                                        "attributes": {
+                                                            "data-value": "marseille",
+                                                            "data-correct": "false"
+                                                        },
+                                                        "components": [
+                                                            {
+                                                                "tagName": "input",
+                                                                "void": true,
+                                                                "attributes": {
+                                                                    "type": "checkbox",
+                                                                    "value": "marseille"
+                                                                }
+                                                            },
+                                                            {
+                                                                "tagName": "span",
+                                                                "type": "text",
+                                                                "classes": [
+                                                                    "quiz-answer-text"
+                                                                ],
+                                                                "components": [
+                                                                    {
+                                                                        "type": "textnode",
+                                                                        "content": "Marseille"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "button",
+                                                "classes": [
+                                                    "quiz-submit",
+                                                    "btn",
+                                                    "btn-primary"
+                                                ],
+                                                "attributes": {
+                                                    "type": "button"
+                                                },
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Valider"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "p",
+                                                "classes": [
+                                                    "quiz-feedback"
+                                                ],
+                                                "attributes": {
+                                                    "aria-live": "polite"
+                                                }
+                                            },
+                                            {
+                                                "tagName": "button",
+                                                "name": "Bouton Voir mon résultat",
+                                                "classes": [
+                                                    "quiz-result-button",
+                                                    "btn",
+                                                    "btn-success"
+                                                ],
+                                                "attributes": {
+                                                    "type": "button"
+                                                },
+                                                "components": [
+                                                    {
+                                                        "type": "textnode",
+                                                        "content": "Voir mon résultat"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "tagName": "p",
+                                                "name": "Résultat du quiz",
+                                                "classes": [
+                                                    "quiz-total-result"
+                                                ],
+                                                "attributes": {
+                                                    "aria-live": "polite"
+                                                }
                                             }
                                         ]
                                     }
@@ -162,10 +615,10 @@
                             "tagName": "html"
                         }
                     },
-                    "id": "ck9hunHVX31vD8ij"
+                    "id": "BoF0G1u6niE0UnxR"
                 }
             ],
-            "id": "M863s0h3KCikROeu"
+            "id": "SNYRfyH6kG4XP8QA"
         }
     ],
     "symbols": []
