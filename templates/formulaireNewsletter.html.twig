@@ -5,14 +5,22 @@
 <body>
     <div class="container mt-5">
         <h1 class="mb-4">Inscription à la Newsletter</h1>
+        <p>Bienvenue sur Gravitas ! Votre espace dédié à l'information politique. Veuillez entrer votre adresse email pour vous inscrire à notre newsletter et recevoir les dernières nouvelles pour mieux comprendre les enjeux qui façonnent la France.</p>
         <form action="inscription_newsletter.php" method="post" novalidate>
 
             <div class="mb-3">  
                 <label for="email" class="form-label">Email</label>
                 <input type="email" class="form-control" id="email" name="email" placeholder="identifiant@domaine.com" required>
             </div>
-
-            <button type="submit" class="btn btn-primary" href="inscription_newsletter.php" onclick="return validateEmail();">S'inscrire</button>
+            <div class="mb-3">
+                <input type="checkbox" id="accept">
+                <label for="accept">J'ai pris connaissance de la politique de confidentialité.</label>
+                <br>
+                <input type="checkbox" id="accept2">
+                <label for="accept2">J'autorise Gravitas à m'envoyer des informations via email.</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" onclick="return validateEmail();">S'inscrire</button>
         </form>
     </div>
 
