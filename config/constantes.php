@@ -11,6 +11,7 @@ define('DB_HOST', $config_bd['host']);
 define('DB_NAME', $config_bd['name']);
 define('DB_USER', $config_bd['user']);
 define('DB_PWD', $config_bd['pass']);
+define('BASE_URL', $config_bd['base_url']);
 
 $config_website = parse_ini_file('webapp_infos.ini');
 
