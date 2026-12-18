@@ -1,6 +1,9 @@
 {% extends 'base.html.twig' %}
 {% block css %}
-    <link rel="stylesheet" href="src/stylePageAccueil.css">
+    <link rel="stylesheet" href="{{ css }}/stylePageAccueil.css">
+    <link rel="stylesheet" href="{{ css }}/apparence.css">
+    {# Sans defer : le thème est appliqué avant l'affichage, donc pas de flash blanc #}
+    <script src="{{ css }}/apparence.js"></script>
 {% endblock css %}
 {% block content %}
     <body>
@@ -16,21 +19,104 @@
     </nav>
     <main id="PageAccueil">
         <section id="articleDuJour" class="colonne1PageAccueil">
-            <article>
-                Globalement link l'article ici mais en responsive ce sera compliqué
-            </article>
+            <h2>Article du jour</h2>
+            {% if articleDuJour is not null %}
+                <article>
+                    <h3>{{ articleDuJour.get_titre() }}</h3>
+                    {# On retire le HTML (l'éditeur GrapesJS en génère) et on coupe l'extrait #}
+                    <p>{{ articleDuJour.get_contenu()|striptags|slice(0, 200) }}…</p>
+                    <a class="btn btn-primary"
+                       href="index.php?controleur=Article&methode=afficher&id={{ articleDuJour.getIdArticle() }}">
+                        Lire l'article
+                    </a>
+                </article>
+            {% else %}
+                <p>Aucun article disponible pour le moment.</p>
+            {% endif %}
         </section>
 
         <section id="descriptionAppli" class="colonne2PageAccueil">
             <article>
-                Bonsoir ici la description de l'application
+            <p>Gravitas est l'application web que nous souhaitons proposer en réponse à un contexte politique compliqué. Bien qu'abordant 
+            un sujet sérieux et même majeur comme la politique, elle se veut ludique et interactive, mélangeant textes, images et vidéos. 
+            Une partie vitale de l'application sera axée sur des jeux interactifs en lien avec la politique.
+
+            Cette gamification de l'application est fondamentale pour son fonctionnement. En effet, par le biais de petits jeux, comme un 
+            memory ou un morpion, la politique sera plus ludique, intéressante et moins stigmatisée pour sa connotation sérieuse. C'est 
+            ainsi que Gravitas souhaite se démarquer, en créant un aspect et une atmosphère où la politique n'est pas une contrainte ou un 
+            sujet frustrant et ennuyeux.
+            
+            L'application apportera des informations et des faits permettant d'élever la culture politique des utilisateurs. Cela 
+            bénéficiera également aux institutions car selon nous un peuple avec une culture politique décente permet des 
+            institutions satisfaisantes. Elle s'appuiera sur des articles d'actualité mais également des articles historiques autour 
+            des multiples sujets touchant la longue histoire de la politique française. Elle s'appuiera aussi sur bon nombre de 
+            statistiques, graphiques et explications des personnalités politiques, des partis et de termes spécifiques. Gravitas a 
+            principalement pour but de réconcilier les Français avec la politique, de la mettre plus en avant. Quel que soit l'âge, 
+            le genre, la classe sociale de l'utilisateur et son niveau d'engagement politique. 
+
+            Les articles seront écrits entièrement par l’équipe avec une vérification réalisée également par l’équipe. Nos 
+            recherches extensives sur les sujets que nous présenterons permettront de proposer un contenu exhaustif et qualitatif 
+            sur la base d’études et de livres traitant des différents sujets. Ces sources seront citées à la fin de chaque article 
+            pour créditer les auteurs. 
+
+            Concernant les statistiques que nous emploierons, nous utiliserons des statistiques réalisées par des organismes d’Etat 
+            comme info.gouv.fr ou le site de l’Assemblée Nationale mais également l’INSEE. Cela nous permettra de créer des 
+            graphiques qui seront visuellement plus intéressant que des chiffres bruts. De plus, les explications liées à ces 
+            graphiques seront réalisées par l’équipe dans son ensemble. Il en viendra donc à notre compréhension et interprétation 
+            des chiffres que nous allons récolter puis présenter. 
+
+            Nous mettons un point d’honneur à faire nous-mêmes les articles et explications pour prouver que la politique et sa 
+            compréhension est à la portée de tous sans pour autant être un professionnel du milieu politique. Les citoyens sont 
+            capables de s’emparer de ces sujets et de faire mûrir leur réflexion par eux-mêmes. 
+
+            Les utilisateurs pourront s'identifier et consulter le contenu varié du site. Cependant ils ne pourront pas 
+            directement modifier le contenu. En effet, ils devront remplir un ticket concernant un sujet bien précis qui sera 
+            traité par l’équipe de modérateurs. Ces derniers, ont pour rôle de créer, modifier et supprimer le contenu du site 
+            mais également de consulter les tickets déposés par les utilisateurs connectés sur le site. Les modérateurs choisiront, 
+            en fonction de la requête, de répondre au ticket favorablement ou non.  
+            
+            </p>
             </article>
         </section>
 
         <section id="apparenceAppli" class="colonne3PageAccueil">
-            <article>
-                Bonsoir ici la feature d'apparence du site web
-            </article>
+            <div class="apparence-panel" id="apparence-panel" role="group" aria-labelledby="apparence-titre">
+                <h2 id="apparence-titre">Apparence</h2>
+ 
+                <fieldset class="apparence-groupe">
+                    <legend>Taille du texte</legend>
+                    <div class="apparence-options">
+                        {% for valeur, libelle in {'petit': 'Petit', 'standard': 'Standard', 'grand': 'Grand'} %}
+                            <div>
+                                <input type="radio" name="apparence-taille" id="taille-{{ valeur }}" value="{{ valeur }}">
+                                <label class="apparence-option" for="taille-{{ valeur }}">
+                                    <span class="apparence-apercu apercu-taille-{{ valeur }}" aria-hidden="true">A</span>
+                                    {{ libelle }}
+                                </label>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </fieldset>
+ 
+                <fieldset class="apparence-groupe">
+                    <legend>Couleur de fond</legend>
+                    <div class="apparence-options">
+                        {% for valeur, libelle in {'clair': 'Clair', 'sepia': 'Sépia', 'sombre': 'Sombre', 'auto': 'Automatique'} %}
+                            <div>
+                                <input type="radio" name="apparence-theme" id="theme-{{ valeur }}" value="{{ valeur }}">
+                                <label class="apparence-option" for="theme-{{ valeur }}">
+                                    <span class="apparence-apercu apercu-{{ valeur }}" aria-hidden="true">Aa</span>
+                                    {{ libelle }}
+                                </label>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </fieldset>
+ 
+                <button type="button" id="apparence-reset" class="btn btn-outline-secondary apparence-reset">
+                    Rétablir les valeurs par défaut
+                </button>
+            </div>
         </section>
     </main>
 </body>
