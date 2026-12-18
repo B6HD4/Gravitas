@@ -6,8 +6,8 @@ require_once 'config/constantes.php';
 // Contrôleurs (la classe mère en premier)
 require_once 'controllers/controller.class.php';
 require_once 'controllers/controller_factory.class.php';
-//require_once 'controllers/controller_accueil.class.php';
-include_once 'controllers/controller_newsletter.class.php';
+require_once 'controllers/controller_accueil.class.php';
+require_once 'controllers/controller_newsletter.class.php';
 
 
 // Modèles
