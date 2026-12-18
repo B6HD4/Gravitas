@@ -2,15 +2,16 @@
 
 require_once 'vendor/autoload.php';
 require_once 'config/constantes.php';
+require_once 'config/twig.php';
 
-// Contrôleurs (la classe mère en premier)
+//Ajout des contrôleurs
 require_once 'controllers/controller.class.php';
 require_once 'controllers/controller_factory.class.php';
 require_once 'controllers/controller_accueil.class.php';
 require_once 'controllers/controller_newsletter.class.php';
 
 
-// Modèles
+//Ajout des modèles
 require_once 'modeles/bd.class.php';
 
 require_once 'modeles/Badge.class.php';
