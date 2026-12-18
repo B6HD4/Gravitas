@@ -3,7 +3,7 @@
 use Twig\Environment;
 use Twig\Loader\FilesystemLoader;
 
-class controllerBadge {
+class controllerBadge extends Controller {
         public function __construct(Environment      $twig,
                                     FilesystemLoader $loader) {
                 parent::__construct($twig, $loader);
@@ -15,10 +15,10 @@ class controllerBadge {
          */
         public function afficher(): void {
                 //Génération de la vue
-                $template = $this->getTwig()->load('');
+                $template = $this->getTwig()->load('pageBadges.html.twig');
 
                 echo $template->render(array(
-                        'titre' => '',
+                        'titre' => 'Badges',
 
                 ));
         }

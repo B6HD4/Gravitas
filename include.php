@@ -8,6 +8,7 @@ require_once 'config/twig.php';
 require_once 'controllers/controller.class.php';
 require_once 'controllers/controller_factory.class.php';
 require_once 'controllers/controller_accueil.class.php';
+require_once 'controllers/controller_badge.class.php';
 require_once 'controllers/controller_newsletter.class.php';
 
 
