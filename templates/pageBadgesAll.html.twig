@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block content %}
+        <body>
+        <div class="container mt-5">
+                <h1 class="mb-4">Badges !</h1>
+                <div class="row">
+                        {% for badge in badges %}
+                                <div class="col-md-4 mb-4">
+                                        <div class="card h-100">
+                                                <a href="index.php?controleur=Badge&methode=afficher&id_badge={{ badge.idBadge }}"
+                                                   class="btn">
+                                                        <img src="{{ badge.lienImage }}"
+                                                             class="card-img-top"
+                                                             alt="">
+                                                        <div class="card-body">
+                                                                <h5 class="card-title">{{ badge.libelle }}</h5>
+                                                        </div>
+                                                </a>
+                                        </div>
+                                </div>
+                        {% endfor %}
+                </div>
+        </div>
+        </body>
+{% endblock %}

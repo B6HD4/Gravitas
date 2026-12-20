@@ -27,8 +27,10 @@ class Badge {
          * @param string|null $lienImage
          * @param string|null $idThematique
          */
-        public function __construct(?string $idBadge, ?string $libelle, ?string $lienImage, ?string $idThematique)
-        {
+        public function __construct(?string $idBadge = null,
+                                    ?string $libelle = null,
+                                    ?string $lienImage = null,
+                                    ?string $idThematique = null) {
                 $this->idBadge = $idBadge;
                 $this->libelle = $libelle;
                 $this->lienImage = $lienImage;
@@ -38,63 +40,56 @@ class Badge {
         /**
          * @return string|null
          */
-        public function getIdThematique(): ?string
-        {
+        public function getIdThematique(): ?string {
                 return $this->idThematique;
         }
 
         /**
          * @param string|null $idThematique
          */
-        public function setIdThematique(?string $idThematique): void
-        {
+        public function setIdThematique(?string $idThematique): void {
                 $this->idThematique = $idThematique;
         }
+
         /**
          * @return string|null
          */
-        public function getIdBadge(): ?string
-        {
+        public function getIdBadge(): ?string {
                 return $this->idBadge;
         }
 
         /**
          * @param string|null $idBadge
          */
-        public function setIdBadge(?string $idBadge): void
-        {
+        public function setIdBadge(?string $idBadge): void {
                 $this->idBadge = $idBadge;
         }
 
         /**
          * @return string|null
          */
-        public function getLibelle(): ?string
-        {
+        public function getLibelle(): ?string {
                 return $this->libelle;
         }
 
         /**
          * @param string|null $libelle
          */
-        public function setLibelle(?string $libelle): void
-        {
+        public function setLibelle(?string $libelle): void {
                 $this->libelle = $libelle;
         }
 
         /**
          * @return string|null
          */
-        public function getLienImage(): ?string
-        {
+        public function getLienImage(): ?string {
                 return $this->lienImage;
         }
 
         /**
          * @param string|null $lienImage
          */
-        public function setLienImage(?string $lienImage): void
-        {
+        public function setLienImage(?string $lienImage): void {
                 $this->lienImage = $lienImage;
         }
 
