@@ -4,10 +4,11 @@
  * Contrôleur d'inscription : fait le lien entre la vue (Twig) et le modèle (Utilisateur, UtilisateurDao).
  * Les méthodes publiques sont appelées via Controller::call() et retournent le HTML à afficher.
  */
+/*
 class ControllerInscription extends Controller
 {
     
-    /** Affiche le formulaire d'inscription. */
+    // Affiche le formulaire d'inscription.
     public function afficher()
     {
         $template = $this->getTwig()->load('pageInscription.html.twig');
@@ -17,7 +18,7 @@ class ControllerInscription extends Controller
         ));
     }
 
-    /** Traite le formulaire d'inscription (POST). */
+    // Traite le formulaire d'inscription (POST).
     public function inscrire(): string
     {
         $post = $this->getPost();
@@ -71,7 +72,7 @@ class ControllerInscription extends Controller
 
     // ------------------------------------------------------------------
 
-    /** @return array<string,string> erreurs indexées par nom de champ */
+    // @return array<string,string> erreurs indexées par nom de champ
     private function valider(string $pseudo, string $email, string $password): array
     {
         $errors = [];
@@ -92,9 +93,101 @@ class ControllerInscription extends Controller
         return $errors;
     }
 
-    /** Retourne la valeur d'un champ POST, ou '' s'il est absent ou n'est pas une chaîne. */
+    // Retourne la valeur d'un champ POST, ou '' s'il est absent ou n'est pas une chaîne.
     private function lireChamp(array $post, string $nom): string
     {
         return is_string($post[$nom] ?? null) ? $post[$nom] : '';
+    }
+}
+*/
+//<?php
+
+class ControllerInscription extends Controller
+{
+    public function __construct(\Twig\Environment $twig, \Twig\Loader\FilesystemLoader $loader)
+    {
+        parent::__construct($twig, $loader);
+    }
+
+    /** Affiche le formulaire d'inscription. */
+    public function afficher()
+    {
+        // Génération de la vue
+        $template = $this->getTwig()->load('pageInscription.html.twig');
+
+        echo $template->render(array(
+            'titre' => 'Inscription',
+        ));
+    }
+
+    /** Traite le formulaire d'inscription (POST). */
+    public function inscrire()
+    {
+        $post = $this->getPost();
+
+        // Formulaire non soumis : on réaffiche simplement la page
+        if ($post === null) {
+            $this->afficher();
+            return;
+        }
+
+        $pseudo = trim($post['pseudo'] ?? '');
+        $email = strtolower(trim($post['email'] ?? ''));
+        $password = $post['password'] ?? ''; // pas de trim : les espaces font partie du mot de passe
+
+        // Validation des champs
+        $errors = array();
+
+        $longueur = mb_strlen($pseudo);
+        if ($longueur < 2 || $longueur > 50 || !preg_match('~^[\p{L}\p{N}_.-]+$~u', $pseudo)) {
+            $errors['pseudo'] = 'Pseudo : 2 à 50 caractères (lettres, chiffres, _ . -).';
+        }
+
+        if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 255) {
+            $errors['email'] = 'Adresse email invalide.';
+        }
+
+        $erreurPassword = PasswordValidator::getError($password);
+        if ($erreurPassword !== null) {
+            $errors['password'] = $erreurPassword;
+        }
+
+        // Vérification que l'utilisateur n'existe pas déjà
+        $managerUtilisateur = new UtilisateurDao($this->getPdo());
+        if (!isset($errors['email']) && $managerUtilisateur->emailExiste($email)) {
+            $errors['email'] = 'Un compte existe déjà avec cet email.';
+        }
+        if (!isset($errors['pseudo']) && $managerUtilisateur->pseudoExiste($pseudo)) {
+            $errors['pseudo'] = 'Ce pseudo est déjà utilisé.';
+        }
+
+        // En cas d'erreur, on réaffiche le formulaire avec les messages
+        if ($errors !== array()) {
+            $template = $this->getTwig()->load('pageInscription.html.twig');
+
+            echo $template->render(array(
+                'titre' => 'Inscription',
+                'errors' => $errors,
+                'old' => array('pseudo' => $pseudo, 'email' => $email),
+            ));
+            return;
+        }
+
+        // Création de l'utilisateur (les droits sont fixés côté serveur, jamais via le formulaire)
+        $utilisateur = new Utilisateur();
+        $utilisateur->setPseudo($pseudo);
+        $utilisateur->setEmail($email);
+        $utilisateur->setPassword(password_hash($password, PASSWORD_DEFAULT));
+        $utilisateur->setDroits('user');
+
+        $managerUtilisateur->ajouter($utilisateur);
+
+        // Affichage du message de succès
+        $template = $this->getTwig()->load('pageInscription.html.twig');
+
+        echo $template->render(array(
+            'titre' => 'Inscription',
+            'succes' => true,
+        ));
     }
 }
